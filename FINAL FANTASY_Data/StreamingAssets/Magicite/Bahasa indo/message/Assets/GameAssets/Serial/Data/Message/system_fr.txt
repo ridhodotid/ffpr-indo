@@ -1,0 +1,1089 @@
+MSG_JOB_NAME_01	Warrior
+MSG_JOB_NAME_02	Thief
+MSG_JOB_NAME_03	Monk
+MSG_JOB_NAME_04	Red Mage
+MSG_JOB_NAME_05	White Mage
+MSG_JOB_NAME_06	Black Mage
+MSG_JOB_NAME_07	Knight
+MSG_JOB_NAME_08	Ninja
+MSG_JOB_NAME_09	Master
+MSG_JOB_NAME_10	Red Wizard
+MSG_JOB_NAME_11	White Wizard
+MSG_JOB_NAME_12	Black Wizard
+MSG_JOB_INF_01	Mampu menggunakan berbagai macam senjata dan baju zirah.
+MSG_JOB_INF_02	Lincah berlari mengeliling lawan.
+MSG_JOB_INF_03	Ahli dalam serangan tangan kosong.
+MSG_JOB_INF_04	Ahli dalam menggunakan sihir hitam maupun sihir putih.
+MSG_JOB_INF_05	Mendukung tim dengan sihir putih.
+MSG_JOB_INF_06	Melukai musuh dengan sihir hitam.
+MSG_MAGIC_NAME_01	<IC_WMGC>Cure
+MSG_MAGIC_NAME_02	<IC_WMGC>Dia
+MSG_MAGIC_NAME_03	<IC_WMGC>Protect
+MSG_MAGIC_NAME_04	<IC_WMGC>Blink
+MSG_MAGIC_NAME_05	<IC_WMGC>Blindna
+MSG_MAGIC_NAME_06	<IC_WMGC>Silence
+MSG_MAGIC_NAME_07	<IC_WMGC>NulShock
+MSG_MAGIC_NAME_08	<IC_WMGC>Invis
+MSG_MAGIC_NAME_09	<IC_WMGC>Cura
+MSG_MAGIC_NAME_10	<IC_WMGC>Diara
+MSG_MAGIC_NAME_11	<IC_WMGC>NulBlaze
+MSG_MAGIC_NAME_12	<IC_WMGC>Heal
+MSG_MAGIC_NAME_13	<IC_WMGC>Poisona
+MSG_MAGIC_NAME_14	<IC_WMGC>Fear
+MSG_MAGIC_NAME_15	<IC_WMGC>NulFrost
+MSG_MAGIC_NAME_16	<IC_WMGC>Vox
+MSG_MAGIC_NAME_17	<IC_WMGC>Curaga
+MSG_MAGIC_NAME_18	<IC_WMGC>Life
+MSG_MAGIC_NAME_19	<IC_WMGC>Diaga
+MSG_MAGIC_NAME_20	<IC_WMGC>Healara
+MSG_MAGIC_NAME_21	<IC_WMGC>Stona
+MSG_MAGIC_NAME_22	<IC_WMGC>Exit
+MSG_MAGIC_NAME_23	<IC_WMGC>Protera
+MSG_MAGIC_NAME_24	<IC_WMGC>Invisira
+MSG_MAGIC_NAME_25	<IC_WMGC>Curaja
+MSG_MAGIC_NAME_26	<IC_WMGC>Diaja
+MSG_MAGIC_NAME_27	<IC_WMGC>NulDeath
+MSG_MAGIC_NAME_28	<IC_WMGC>Healaga
+MSG_MAGIC_NAME_29	<IC_WMGC>Full-Life
+MSG_MAGIC_NAME_30	<IC_WMGC>Holy
+MSG_MAGIC_NAME_31	<IC_WMGC>NulAll
+MSG_MAGIC_NAME_32	<IC_WMGC>Dispel
+MSG_MAGIC_NAME_33	<IC_BMGC>Fire
+MSG_MAGIC_NAME_34	<IC_BMGC>Sleep
+MSG_MAGIC_NAME_35	<IC_BMGC>Focus
+MSG_MAGIC_NAME_36	<IC_BMGC>Thunder
+MSG_MAGIC_NAME_37	<IC_BMGC>Blizzard
+MSG_MAGIC_NAME_38	<IC_BMGC>Dark
+MSG_MAGIC_NAME_39	<IC_BMGC>Temper
+MSG_MAGIC_NAME_40	<IC_BMGC>Slow
+MSG_MAGIC_NAME_41	<IC_BMGC>Fira
+MSG_MAGIC_NAME_42	<IC_BMGC>Hold
+MSG_MAGIC_NAME_43	<IC_BMGC>Thundara
+MSG_MAGIC_NAME_44	<IC_BMGC>Focara
+MSG_MAGIC_NAME_45	<IC_BMGC>Sleepra
+MSG_MAGIC_NAME_46	<IC_BMGC>Haste
+MSG_MAGIC_NAME_47	<IC_BMGC>Confuse
+MSG_MAGIC_NAME_48	<IC_BMGC>Blizzara
+MSG_MAGIC_NAME_49	<IC_BMGC>Firaga
+MSG_MAGIC_NAME_50	<IC_BMGC>Scourge
+MSG_MAGIC_NAME_51	<IC_BMGC>Teleport
+MSG_MAGIC_NAME_52	<IC_BMGC>Slowra
+MSG_MAGIC_NAME_53	<IC_BMGC>Thundaga
+MSG_MAGIC_NAME_54	<IC_BMGC>Death
+MSG_MAGIC_NAME_55	<IC_BMGC>Quake
+MSG_MAGIC_NAME_56	<IC_BMGC>Stun
+MSG_MAGIC_NAME_57	<IC_BMGC>Blizzaga
+MSG_MAGIC_NAME_58	<IC_BMGC>Break
+MSG_MAGIC_NAME_59	<IC_BMGC>Saber
+MSG_MAGIC_NAME_60	<IC_BMGC>Blind
+MSG_MAGIC_NAME_61	<IC_BMGC>Flare
+MSG_MAGIC_NAME_62	<IC_BMGC>Stop
+MSG_MAGIC_NAME_63	<IC_BMGC>Warp
+MSG_MAGIC_NAME_64	<IC_BMGC>Kill
+MSG_MAG_INF_01	Menyembuhkan sedikit HP untuk satu teman.
+MSG_MAG_INF_02	Melukai untuk semua musuh jenis mayat hidup.
+MSG_MAG_INF_03	Meningkatkan nilai pertahanan satu teman.
+MSG_MAG_INF_04	Meningkatkan penghindaran pelaku sihir.
+MSG_MAG_INF_05	Menyembuhkan buta.
+MSG_MAG_INF_06	Mencegah semua musuh dari pemakaian sihir.
+MSG_MAG_INF_07	Mengurangi setengah dari serangan berelemen petir.
+MSG_MAG_INF_08	Meningkatkan penghindaran satu teman.
+MSG_MAG_INF_09	Lebih memulihkan HP untuk satu teman.
+MSG_MAG_INF_10	Lebih melukai untuk semua musuh jenis mayat hidup.
+MSG_MAG_INF_11	Mengurangi setengah dari serangan berelemen api.
+MSG_MAG_INF_12	Menyembuhkan sedikit HP untuk semua anggota grup.
+MSG_MAG_INF_13	Menyembuhkan keracunan.
+MSG_MAG_INF_14	Mengusir lawan dalam ketakutan.
+MSG_MAG_INF_15	Mengurangi setengah dari serangan berlemen es.
+MSG_MAG_INF_16	Menyembuhkan "bisu".
+MSG_MAG_INF_17	Memulihkan banyak HP untuk satu teman.
+MSG_MAG_INF_18	Menghidupkan satu teman yang mati (KO).
+MSG_MAG_INF_19	Sangat melukai semua musuh jenis mayat hidup.
+MSG_MAG_INF_20	Menyembuhkan HP untuk semua anggota grup.
+MSG_MAG_INF_21	Menyembuhkan membatu.
+MSG_MAG_INF_22	Memindahkan grup keluar dari penjara bawah tanah.
+MSG_MAG_INF_23	Meningkatkan pertahanan grup.
+MSG_MAG_INF_24	Meningkatkan penghindaran grup.
+MSG_MAG_INF_25	Paling memulihkan seluruh HP satu teman. (terjemahan PR ada efek tambahan memulihkan beberapa status efek)
+MSG_MAG_INF_26	Paling melukai untuk semua jenis myat hidup.
+MSG_MAG_INF_27	Meningkatkan pertahanan grup terhadap serangan "death".
+MSG_MAG_INF_28	Memulihkan HP dalam jumlah besar ke semua anggota grup.
+MSG_MAG_INF_29	Menghidupkan satu teman dan memulihkan seluruh HP.
+MSG_MAG_INF_30	Memberikan serangan ke semua musuh dengan cahaya suci.
+MSG_MAG_INF_31	Mengurangi setengah dari serangan sihir.
+MSG_MAG_INF_32	Menghilangkan pertahanan sihir satu musuh. (maksudnya buff musuh)
+MSG_MAG_INF_33	Memberikan serangan berelemen api untuk satu musuh.
+MSG_MAG_INF_34	Membuat semua musuh tertidur.
+MSG_MAG_INF_35	Menurunkan penghindaran satu musuh.
+MSG_MAG_INF_36	Memberikan serangan berelemen petir untuk satu musuh.
+MSG_MAG_INF_37	Memberikan serangan berelemn es untuk satu musuh.
+MSG_MAG_INF_38	Membutakan semua musuh dengan kegelapan.
+MSG_MAG_INF_39	Meningkatkan kemampuan serangan satu teman.
+MSG_MAG_INF_40	Mengurangi jumlah serangan semua musuh.
+MSG_MAG_INF_41	Memberikan serangan musuh berelemen api untuk semua musuh.
+MSG_MAG_INF_42	Menahan satu musuh.
+MSG_MAG_INF_43	Memberikan serangan berelemen petir untuk semua musuh
+MSG_MAG_INF_44	Menurunkan penghindaran untuk semua musuh.
+MSG_MAG_INF_45	Membuat satu musuh tertidur pulas.
+MSG_MAG_INF_46	Menggandakan jumlah serangan sebesar 2x lipat untuk satu teman.
+MSG_MAG_INF_47	Membuat musuh saling menyerang satu sama lain.
+MSG_MAG_INF_48	Lebih memberikan serangan berelemen es untuk semua musuh.
+MSG_MAG_INF_49	Sangat memberikan serangan berelemen api untuk semua musuh.
+MSG_MAG_INF_50	Membunuh semua musuh seketika.
+MSG_MAG_INF_51	Memindahkan grup ke lantai sebelumnya (OP).
+MSG_MAG_INF_52	Lebih mengurangi jumlah serangan satu musuh.
+MSG_MAG_INF_53	Sangat memberikan serangan berelemen petir ke semua musuh.
+MSG_MAG_INF_54	Membunuh satu musuh seketika (ampas).
+MSG_MAG_INF_55	Memanggil gempa bumi untuk menelan musuh.
+MSG_MAG_INF_56	Melumpuhkan satu musuh.
+MSG_MAG_INF_57	Sangat memberikan serangan berlemen es ke semua musuh.
+MSG_MAG_INF_58	Membatukan satu musuh.
+MSG_MAG_INF_59	Meningkatkan serangan dan akurasi pelaku sihir.
+MSG_MAG_INF_60	Membutakan satu musuh dengan kegelapan.
+MSG_MAG_INF_61	Menyerang semua musuh dengan cahaya dan api.
+MSG_MAG_INF_62	Menghentikan waktu dan melumpuhkan semua musuh.
+MSG_MAG_INF_63	Membuang musuh ke dimensi yang lain.
+MSG_MAG_INF_64	Membunuh satu musuh secara instan.
+MSG_ITEM_NAME_01	<IC_DRAG>Potion
+MSG_ITEM_NAME_02	<IC_BAG>Antidote
+MSG_ITEM_NAME_03	<IC_BAG>Gold Needle
+MSG_ITEM_NAME_04	<IC_TENTO>Sleeping Bag
+MSG_ITEM_NAME_05	<IC_TENTO>Tent
+MSG_ITEM_NAME_06	<IC_TENTO>Cottage
+MSG_ITEM_NAME_07	<IC_DRAG>Hi-Potion
+MSG_ITEM_NAME_08	<IC_DRAG>X-Potion
+MSG_ITEM_NAME_09	<IC_DRAG>Ether
+MSG_ITEM_NAME_11	<IC_DRAG>Dry Ether
+MSG_ITEM_NAME_12	<IC_DRAG>Elixir
+MSG_ITEM_NAME_14	<IC_BAG>Phoenix Down
+MSG_ITEM_NAME_15	<IC_BAG>Remedy
+MSG_ITEM_NAME_16	<IC_BAG>Eye Drops
+MSG_ITEM_NAME_17	<IC_BAG>Echo Grass
+MSG_ITEM_NAME_39	<IC_BAG>Strength Tonic
+MSG_ITEM_NAME_40	<IC_BAG>Giant's Tonic
+MSG_ITEM_NAME_42	<IC_BAG>Protect Drink
+MSG_ITEM_NAME_43	<IC_BAG>Speed Drink
+MSG_ITEM_INF_01	Memulihkan 50 HP.
+MSG_ITEM_INF_02	Menyembuhkan racun.
+MSG_ITEM_INF_03	Memulihkan membatu.
+MSG_ITEM_INF_04	Memulihkan sebagian HP tim.\nHanya dapat digunakan diluar ruangan.
+MSG_ITEM_INF_05	Memulihkan sebagian HP dan MP tim.\nHanya dapat digunakan diluar ruangan.
+MSG_ITEM_INF_06	Memulihkan penuh HP dan MP.\nHanya dapat digunakan diluar ruangan.
+MSG_ITEM_INF_07	Memulihkan 150 HP.
+MSG_ITEM_INF_08	Memulihkan penuh HP.
+MSG_ITEM_INF_09	Memulihkan 1 MP untuk setiap level sihir (versi indo/psp 50 MP)
+MSG_ITEM_INF_11	Memulihkan 5 MP untuk setiap level sihir (versi indo/psp 50 MP)
+MSG_ITEM_INF_12	Memulihkan penuh HP dan MP.
+MSG_ITEM_INF_14	Menghidupkan satu teman yang KO.
+MSG_ITEM_INF_15	Memulihkan kelainan kecuali membatu dan KO.
+MSG_ITEM_INF_16	Menyembuhkan buta (darkness).
+MSG_ITEM_INF_17	Menyembuhkan bisu.
+MSG_ITEM_INF_39	Meningkatkan Serangan (versi indo/psp teksnya sementara waktu).
+MSG_ITEM_INF_40	Meningkatkan HP maksimum (versi indo/psp teksnya sementara waktu).
+MSG_ITEM_INF_42	Meningkatkan Pertahanan (versi indo/psp teksnya sementara waktu).
+MSG_ITEM_INF_43	Meningkatkan Kelincahan (versi indo/psp teksnya sementara waktu).
+MSG_WEAPON_NAME_01	<IC_NIF>Knife
+MSG_WEAPON_NAME_02	<IC_WND>Staff
+MSG_WEAPON_NAME_03	<IC_WND>Healing Staff
+MSG_WEAPON_NAME_04	<IC_NIF>Dagger
+MSG_WEAPON_NAME_05	<IC_HMR>Hammer
+MSG_WEAPON_NAME_06	<IC_SRD>Rapier
+MSG_WEAPON_NAME_07	<IC_KTN>Scimitar
+MSG_WEAPON_NAME_08	<IC_NIF>Mythril Knife
+MSG_WEAPON_NAME_09	<IC_NCK>Nunchaku
+MSG_WEAPON_NAME_10	<IC_WND>Power Staff
+MSG_WEAPON_NAME_11	<IC_HMR>Mythril Hammer
+MSG_WEAPON_NAME_12	<IC_WND>Mage's Staff
+MSG_WEAPON_NAME_13	<IC_SRD>Saber
+MSG_WEAPON_NAME_14	<IC_WND>Crosier
+MSG_WEAPON_NAME_15	<IC_KTN>Falchion
+MSG_WEAPON_NAME_16	<IC_SRD>Broadsword
+MSG_WEAPON_NAME_17	<IC_WND>Wizard's Staff
+MSG_WEAPON_NAME_18	<IC_NCK>Iron Nunchaku
+MSG_WEAPON_NAME_19	<IC_AX>Battle Axe
+MSG_WEAPON_NAME_20	<IC_SRD>Rune Blade
+MSG_WEAPON_NAME_21	<IC_SRD>Werebuster
+MSG_WEAPON_NAME_22	<IC_HMR>Thor's Hammer
+MSG_WEAPON_NAME_23	<IC_SRD>Wyrmkiller
+MSG_WEAPON_NAME_24	<IC_SRD>Coral Sword
+MSG_WEAPON_NAME_25	<IC_SRD>Longsword
+MSG_WEAPON_NAME_26	<IC_SRD>Great Sword
+MSG_WEAPON_NAME_27	<IC_AX>Great Axe
+MSG_WEAPON_NAME_28	<IC_SRD>Razer
+MSG_WEAPON_NAME_29	<IC_NIF>Cat Claws
+MSG_WEAPON_NAME_30	<IC_SRD>Mythril Sword
+MSG_WEAPON_NAME_31	<IC_SRD>Vorpal Sword
+MSG_WEAPON_NAME_32	<IC_AX>Mythril Axe
+MSG_WEAPON_NAME_33	<IC_SRD>Flame Sword
+MSG_WEAPON_NAME_34	<IC_AX>Light Axe
+MSG_WEAPON_NAME_35	<IC_SRD>Ice Brand
+MSG_WEAPON_NAME_36	<IC_SRD>Defender
+MSG_WEAPON_NAME_37	<IC_SRD>Sun Blade
+MSG_WEAPON_NAME_38	<IC_KTN>Sasuke's Blade
+MSG_WEAPON_NAME_39	<IC_SRD>Excalibur
+MSG_WEAPON_NAME_40	<IC_KTN>Masamune
+MSG_WEAPON_INF_01	Pisau kecil.
+MSG_WEAPON_INF_02	Tongkat kayu.
+MSG_WEAPON_INF_03	Tongkat yang memanggil sihir Pemulihan (Heal) apabila digunakan.
+MSG_WEAPON_INF_04	Pisau besar.
+MSG_WEAPON_INF_05	Palu yang diciptakan untuk pertempuran.
+MSG_WEAPON_INF_06	Pedang dengan bilah tipis.
+MSG_WEAPON_INF_07	Pedang dengan bilah melengkung.
+MSG_WEAPON_INF_08	Pisau yang ditempa dari mythril.
+MSG_WEAPON_INF_09	Nunchaku kayu.
+MSG_WEAPON_INF_10	Tongkat dengan kekuatan yang bagus.
+MSG_WEAPON_INF_11	Palu yang ditempa dari mythril.
+MSG_WEAPON_INF_12	Tongkat yang memanggil Api 2 (Fira) apabila digunakan.
+MSG_WEAPON_INF_13	Pedang panjang yang dibuat untuk menusuk.
+MSG_WEAPON_INF_14	Tongkat yang diatasnya ada cincin besi.
+MSG_WEAPON_INF_15	Pedang yang melebar hingga ujungnya.
+MSG_WEAPON_INF_16	Pedang dengan bilah bermata lebar.
+MSG_WEAPON_INF_17	Tongkat yang memanggil sihir Bingung apabila digunakan.
+MSG_WEAPON_INF_18	Nunchaku yang terbuat dari besi.
+MSG_WEAPON_INF_19	Kapak yang dibuat untuk pertempuran.
+MSG_WEAPON_INF_20	Pedang yang efektif terhadap pengguna sihir.
+MSG_WEAPON_INF_21	Pedang yang efektif terhadap monster siluman.
+MSG_WEAPON_INF_22	Palu yang memanggil sihir Petir 2 (Thundara) apabila digunakan.
+MSG_WEAPON_INF_23	Pedang yang efektif terhadap naga.
+MSG_WEAPON_INF_24	Pedang yang efektif terhadap monster air.
+MSG_WEAPON_INF_25	Pedang besar, bermata dua.
+MSG_WEAPON_INF_26	Pedang yang efektif terhadap raksasa.
+MSG_WEAPON_INF_27	Kapak besar yang dibuat untuk pertempuran.
+MSG_WEAPON_INF_28	Pedang yang memanggil sihir Scourge apabila digunakan.
+MSG_WEAPON_INF_29	Senjata dengan bilah berbentuk pisau siluet.
+MSG_WEAPON_INF_30	Pedang yang ditempa dari mythril.
+MSG_WEAPON_INF_31	Pedang dengan bilah berbentuk sabit yang sangat tajam.
+MSG_WEAPON_INF_32	Kapak yang ditempa dari mythril.
+MSG_WEAPON_INF_33	Pedang yang menari dengan api.
+MSG_WEAPON_INF_34	Kapak yang memanggil sihir Cahayara (Diara) apabila digunakan.
+MSG_WEAPON_INF_35	Pedang yang dicengkeram oleh dinginnya salju.
+MSG_WEAPON_INF_36	Pedang yang memanggil sihir Blink apabila digunakan.
+MSG_WEAPON_INF_37	Pedang yang efektif terhadap Undead (mayat hidup).
+MSG_WEAPON_INF_38	Katana kecil yang digunakan oleh ninja.
+MSG_WEAPON_INF_39	Pedang yang ditempa dari logam legendaris. (terjemahan versi PR ada tambahan "efektif terhadap segala jenis musuh")
+MSG_WEAPON_INF_40	Katana legendaris tanpa celah.
+MSG_ARMOR_NAME_01	<IC_CLTH>Clothes
+MSG_ARMOR_NAME_02	<IC_ARMOR>Leather Armor
+MSG_ARMOR_NAME_03	<IC_RING>Copper Armlet
+MSG_ARMOR_NAME_04	<IC_ARMOR>Chain Mail
+MSG_ARMOR_NAME_05	<IC_RING>Silver Armlet
+MSG_ARMOR_NAME_06	<IC_ARMOR>Mythril Mail
+MSG_ARMOR_NAME_07	<IC_ARMOR>Iron Armor
+MSG_ARMOR_NAME_08	<IC_CLTH>White Robe
+MSG_ARMOR_NAME_09	<IC_CLTH>Black Robe
+MSG_ARMOR_NAME_10	<IC_RING>Ruby Armlet
+MSG_ARMOR_NAME_11	<IC_ARMOR>Knight's Armor
+MSG_ARMOR_NAME_12	<IC_ARMOR>Flame Mail
+MSG_ARMOR_NAME_13	<IC_ARMOR>Ice Armor
+MSG_ARMOR_NAME_14	<IC_RING>Diamond Armlet
+MSG_ARMOR_NAME_15	<IC_ARMOR>Diamond Armor
+MSG_ARMOR_NAME_16	<IC_ARMOR>Dragon Mail
+MSG_ARMOR_NAME_17	<IC_SHIELD>Leather Shield
+MSG_ARMOR_NAME_18	<IC_SHIELD>Buckler
+MSG_ARMOR_NAME_19	<IC_SHIELD>Iron Shield
+MSG_ARMOR_NAME_20	<IC_SHIELD>Protect Cloak
+MSG_ARMOR_NAME_21	<IC_SHIELD>Mythril Shield
+MSG_ARMOR_NAME_22	<IC_SHIELD>Flame Shield
+MSG_ARMOR_NAME_23	<IC_SHIELD>Ice Shield
+MSG_ARMOR_NAME_24	<IC_SHIELD>Diamond Shield
+MSG_ARMOR_NAME_25	<IC_SHIELD>Aegis Shield
+MSG_ARMOR_NAME_26	<IC_GLOV>Leather Gloves
+MSG_ARMOR_NAME_27	<IC_GLOV>Bronze Gloves
+MSG_ARMOR_NAME_28	<IC_GLOV>Steel Gloves
+MSG_ARMOR_NAME_29	<IC_GLOV>Mythril Gloves
+MSG_ARMOR_NAME_30	<IC_GLOV>Gauntlets
+MSG_ARMOR_NAME_31	<IC_GLOV>Giant's Gloves
+MSG_ARMOR_NAME_32	<IC_GLOV>Diamond Gloves
+MSG_ARMOR_NAME_33	<IC_GLOV>Protect Ring
+MSG_ARMOR_NAME_34	<IC_HEAD>Leather Cap
+MSG_ARMOR_NAME_35	<IC_HEAD>Ribbon
+MSG_ARMOR_NAME_36	<IC_HEAD>Helm
+MSG_ARMOR_NAME_37	<IC_HEAD>Great Helm
+MSG_ARMOR_NAME_38	<IC_HEAD>Mythril Helm
+MSG_ARMOR_NAME_39	<IC_HEAD>Healing Helm
+MSG_ARMOR_NAME_40	<IC_HEAD>Diamond Helm
+MSG_ARMOR_INF_01	Pakaian biasa.
+MSG_ARMOR_INF_02	Baju yang dibuat dari kulit binatang yang dikeraskan.
+MSG_ARMOR_INF_03	Gelang yang dibuat dari tembaga.
+MSG_ARMOR_INF_04	Baju yang terbuat dari rangkaian cincin besi.
+MSG_ARMOR_INF_05	Gelang yang dibuat dari perak.
+MSG_ARMOR_INF_06	Baju yang dibuat dari mythril.
+MSG_ARMOR_INF_07	Baju yang dibuat dari besi yang dipalu tipis.
+MSG_ARMOR_INF_08	Jubah yang memanggil sihir Hilara (Invisira) apabila digunakan (terjemahan versi PR tahan api dan instant death).
+MSG_ARMOR_INF_09	Jubah yang memanggil sihir Esra (Blizzara) apabila digunakan (terjemahan versi PR tahan es dan waktu).
+MSG_ARMOR_INF_10	Gelang yang dihiasi dengan batu rubi.
+MSG_ARMOR_INF_11	Zirah yang ditempa dari plat baja.
+MSG_ARMOR_INF_12	Baju yang diisi dengan kekuatan api.
+MSG_ARMOR_INF_13	Zirah yang diisi dengan kekuatan es (terjemahan versi PR tahan api).
+MSG_ARMOR_INF_14	Gelang yang dihiasi dengan berlian.
+MSG_ARMOR_INF_15	Zirah yang ditempa dari berlian (terjemahan versi PR tahan petir).
+MSG_ARMOR_INF_16	Baju yang dibuat dari sisik naga. (terjemahan versi PR tahan api dan es)
+MSG_ARMOR_INF_17	Perisai yang dibuat dari kulit binatang dari kulit binatang yang dikeraskan.
+MSG_ARMOR_INF_18	Perisai kecil.
+MSG_ARMOR_INF_19	Perisai yang dibuat dari besi.
+MSG_ARMOR_INF_20	Jubah besar yang dipakai diatas zirah.
+MSG_ARMOR_INF_21	Perisai yang dibuat dari mythril.
+MSG_ARMOR_INF_22	Perisai yang hidup dengan kekuatan api.
+MSG_ARMOR_INF_23	Perisai yang hidup dengan kekuatan es.
+MSG_ARMOR_INF_24	Perisai yang ditempa dari berlian (versi PR tahan terhadap petir)
+MSG_ARMOR_INF_25	Perisai yang melindungi terhadap sihir membatu (terjemahan versi PR ada tambahan racun).
+MSG_ARMOR_INF_26	Sarung tangan yang terbuat dari kulit.
+MSG_ARMOR_INF_27	Sarung tangan yang terbuat dari perunggu.
+MSG_ARMOR_INF_28	Sarung tangan yang terbuat dari baja.
+MSG_ARMOR_INF_29	Sarung tangan yang terbuat dari mythril.
+MSG_ARMOR_INF_30	Sarung tangan yang memanggil sihir Petira (Thundara) apabila digunakan.
+MSG_ARMOR_INF_31	Sarung tangan yang memanggil sihir Pedang (Saber) apabila digunakan.
+MSG_ARMOR_INF_32	Sarung tangan yang terbuat dari berlian.
+MSG_ARMOR_INF_33	Cincin yang melindungi terhadap kematian sekejap.
+MSG_ARMOR_INF_34	Topi yang terbuat dari kulit binatang.
+MSG_ARMOR_INF_35	Pita yang melindungi dari serangan spesial. (elemen dan status efek)
+MSG_ARMOR_INF_36	Helm kecil.
+MSG_ARMOR_INF_37	Helm yang menutupi seluruh kepala.
+MSG_ARMOR_INF_38	Helm yang dibuat dari mythril.
+MSG_ARMOR_INF_39	Helm yang memanggil sihir Pemulih (Heal) apabila digunakan.
+MSG_ARMOR_INF_40	Helm yang dibuat dari berlian.
+MSG_KEY_NAME_01	<IC_IOBJ>Lute
+MSG_KEY_NAME_02	<IC_IOBJ>Crown
+MSG_KEY_NAME_03	<IC_IOBJ>Crystal Eye
+MSG_KEY_NAME_04	<IC_IOBJ>Jolt Tonic
+MSG_KEY_NAME_05	<IC_IOBJ>Mystic Key
+MSG_KEY_NAME_06	<IC_IOBJ>Nitro Powder
+MSG_KEY_NAME_07	<IC_IOBJ>Adamantite
+MSG_KEY_NAME_08	<IC_IOBJ>Rosetta Stone
+MSG_KEY_NAME_09	<IC_IOBJ>Star Ruby
+MSG_KEY_NAME_10	<IC_IOBJ>Earth Rod
+MSG_KEY_NAME_11	<IC_IOBJ>Levistone
+MSG_KEY_NAME_12	<IC_IOBJ>Chime
+MSG_KEY_NAME_13	<IC_IOBJ>Rat's Tail
+MSG_KEY_NAME_14	<IC_IOBJ>Warp Cube
+MSG_KEY_NAME_15	<IC_IOBJ>Bottled Faerie
+MSG_KEY_NAME_16	<IC_IOBJ>Oxyale
+MSG_KEY_NAME_17	<IC_IOBJ>Canoe
+MSG_KEY_INF_01	Instrumen musik yang nyaring dan indah.
+MSG_KEY_INF_02	Mahkota yang berkilauan secara misterius.
+MSG_KEY_INF_03	Bola kristal yang transparan.
+MSG_KEY_INF_04	Serum untuk membangunkan tidur yang paling dalam.
+MSG_KEY_INF_05	Kunci untuk membuka pintu yang disegell menggunakan sihir.
+MSG_KEY_INF_06	Bubuk peledak dengan kekuatan biasa.
+MSG_KEY_INF_07	Logam legendaris dengan kekuatan yang sudah diketahui banyak orang.
+MSG_KEY_INF_08	Prasasti yang bertuliskan tulisan kuno.
+MSG_KEY_INF_09	Permata merah besar.
+MSG_KEY_INF_10	Tongkat yang diisi dengan kekuatan alam dan bumi.
+MSG_KEY_INF_11	Batu misterius yang melayang di udara.
+MSG_KEY_INF_12	Benteng halus yang berasal dari Lufenia.
+MSG_KEY_INF_13	Sebuah lambang keberanian dan kekuatan.
+MSG_KEY_INF_14	Kubus yang terbuat dari zat warna-warni.
+MSG_KEY_INF_15	Botol yang berisi peri.
+MSG_KEY_INF_16	Cairan aneh yang menyemburkan udara.
+MSG_KEY_INF_17	Perahu kecil untuk menyebrangi sungai dan danau.
+MSG_MON_NAME_01	Goblin
+MSG_MON_NAME_02	Goblin Guard
+MSG_MON_NAME_03	Wolf
+MSG_MON_NAME_04	Warg Wolf
+MSG_MON_NAME_05	Werewolf
+MSG_MON_NAME_06	Winter Wolf
+MSG_MON_NAME_07	Lizard
+MSG_MON_NAME_08	Fire Lizard
+MSG_MON_NAME_09	Basilisk
+MSG_MON_NAME_10	Hill Gigas
+MSG_MON_NAME_11	Ice Gigas
+MSG_MON_NAME_12	Fire Gigas
+MSG_MON_NAME_13	Sahagin
+MSG_MON_NAME_14	Sahagin Chief
+MSG_MON_NAME_15	Sahagin Prince
+MSG_MON_NAME_16	Pirate
+MSG_MON_NAME_17	Buccaneer
+MSG_MON_NAME_18	Shark
+MSG_MON_NAME_19	White Shark
+MSG_MON_NAME_20	Bigeyes
+MSG_MON_NAME_21	Deepeyes
+MSG_MON_NAME_22	Skeleton
+MSG_MON_NAME_23	Bloodbones
+MSG_MON_NAME_24	Gigas Worm
+MSG_MON_NAME_25	Crawler
+MSG_MON_NAME_26	Hyenadon
+MSG_MON_NAME_27	Hellhound
+MSG_MON_NAME_28	Ogre
+MSG_MON_NAME_29	Ogre Chief
+MSG_MON_NAME_30	Ogre Mage
+MSG_MON_NAME_31	Cobra
+MSG_MON_NAME_32	Anaconda
+MSG_MON_NAME_33	Sea Snake
+MSG_MON_NAME_34	Scorpion
+MSG_MON_NAME_35	Sea Scorpion
+MSG_MON_NAME_36	Minotaur
+MSG_MON_NAME_37	Minotaur Zombie
+MSG_MON_NAME_38	Troll
+MSG_MON_NAME_39	Sea Troll
+MSG_MON_NAME_40	Shadow
+MSG_MON_NAME_41	Wraith
+MSG_MON_NAME_42	Specter
+MSG_MON_NAME_43	Ghost
+MSG_MON_NAME_44	Zombie
+MSG_MON_NAME_45	Ghoul
+MSG_MON_NAME_46	Ghast
+MSG_MON_NAME_47	Wight
+MSG_MON_NAME_48	Purple Worm
+MSG_MON_NAME_49	Sand Worm
+MSG_MON_NAME_50	Lava Worm
+MSG_MON_NAME_51	Evil Eye
+MSG_MON_NAME_52	Death Eye
+MSG_MON_NAME_53	Medusa
+MSG_MON_NAME_54	Earth Medusa
+MSG_MON_NAME_55	Weretiger
+MSG_MON_NAME_56	Rakshasa
+MSG_MON_NAME_57	Ankheg
+MSG_MON_NAME_58	Remorazz
+MSG_MON_NAME_59	Lesser Tiger
+MSG_MON_NAME_60	Sabertooth
+MSG_MON_NAME_61	Vampire
+MSG_MON_NAME_62	Vampire Lord
+MSG_MON_NAME_63	Gargoyle
+MSG_MON_NAME_64	Horned Devil
+MSG_MON_NAME_65	Earth Elemental
+MSG_MON_NAME_66	Fire Elemental
+MSG_MON_NAME_67	White Dragon
+MSG_MON_NAME_68	Red Dragon
+MSG_MON_NAME_69	Dragon Zombie
+MSG_MON_NAME_70	Green Slime
+MSG_MON_NAME_71	Gray Ooze
+MSG_MON_NAME_72	Ochre Jelly
+MSG_MON_NAME_73	Black Flan
+MSG_MON_NAME_74	Black Widow
+MSG_MON_NAME_75	Tarantula
+MSG_MON_NAME_76	Manticore
+MSG_MON_NAME_77	Sphinx
+MSG_MON_NAME_78	Baretta
+MSG_MON_NAME_79	Desert Baretta
+MSG_MON_NAME_80	Mummy
+MSG_MON_NAME_81	King Mummy
+MSG_MON_NAME_82	Cockatrice
+MSG_MON_NAME_83	Pyrolisk
+MSG_MON_NAME_84	Wyvern
+MSG_MON_NAME_85	Wyrm
+MSG_MON_NAME_86	Allosaurus
+MSG_MON_NAME_87	Tyrannosaur
+MSG_MON_NAME_88	Piranha
+MSG_MON_NAME_89	Red Piranha
+MSG_MON_NAME_90	Crocodile
+MSG_MON_NAME_91	White Croc
+MSG_MON_NAME_92	Ochu
+MSG_MON_NAME_93	Neochu
+MSG_MON_NAME_94	Hydra
+MSG_MON_NAME_95	Fire Hydra
+MSG_MON_NAME_96	Guardian
+MSG_MON_NAME_97	Soldier
+MSG_MON_NAME_98	Water Elemental
+MSG_MON_NAME_99	Air Elemental
+MSG_MON_NAME_100	Water Naga
+MSG_MON_NAME_101	Spirit Naga
+MSG_MON_NAME_102	Chimera
+MSG_MON_NAME_103	Rhyos
+MSG_MON_NAME_104	Piscodemon
+MSG_MON_NAME_105	Mindflayer
+MSG_MON_NAME_106	Garland
+MSG_MON_NAME_107	Green Dragon
+MSG_MON_NAME_108	Blue Dragon
+MSG_MON_NAME_109	Clay Golem
+MSG_MON_NAME_110	Stone Golem
+MSG_MON_NAME_111	Iron Golem
+MSG_MON_NAME_112	Black Knight
+MSG_MON_NAME_113	Death Knight
+MSG_MON_NAME_114	Astos
+MSG_MON_NAME_115	Dark Wizard
+MSG_MON_NAME_116	Dark Fighter
+MSG_MON_NAME_117	Crazy Horse
+MSG_MON_NAME_118	Nightmare
+MSG_MON_NAME_119	Warmech
+MSG_MON_NAME_120	Lich
+MSG_MON_NAME_121	Marilith
+MSG_MON_NAME_122	Kraken
+MSG_MON_NAME_123	Tiamat
+MSG_MON_NAME_124	Chaos
+MSG_MON_ATK_01	Badai Es
+MSG_MON_ATK_02	Nyala Api
+MSG_MON_ATK_03	Sorotan
+MSG_MON_ATK_04	Sorotan
+MSG_MON_ATK_05	Kilat
+MSG_MON_ATK_07	Gempa Bumi
+MSG_MON_ATK_08	Sorotan
+MSG_MON_ATK_09	Sorotan
+MSG_MON_ATK_10	Sorotan
+MSG_MON_ATK_15	Stone Gas
+MSG_MON_ATK_16	Ledakan Pikiran
+MSG_MON_ATK_17	Gas Beracun
+MSG_MON_ATK_18	Halilintar
+MSG_MON_ATK_19	Gas Mematikan
+MSG_MON_ATK_20	Mendengus
+MSG_MON_ATK_21	Serangan Nuklir
+MSG_MON_ATK_22	Tinta
+MSG_MON_ATK_23	Anak Panah Beracun
+MSG_MON_ATK_24	Sorotan
+MSG_MON_ATK_25	Tsunami
+MSG_MON_ATK_26	Badai Angin
+MSG_LOCATION_STICK	(AREA_NAME) – (MAP_NAME)
+MSG_LOCATION_STICK_01	(AREA_NAME)
+MSG_LOCATION_STICK_02	(MAP_NAME)
+MSG_MAP_NAME_01	World Map
+MSG_MAP_NAME_02	Elven Castle
+MSG_MAP_NAME_03	Elfheim
+MSG_MAP_NAME_04	Onrac
+MSG_MAP_NAME_05	Gaia
+MSG_MAP_NAME_06	Caravan
+MSG_MAP_NAME_07	Crescent Lake
+MSG_MAP_NAME_08	Castle Cornelia
+MSG_MAP_NAME_09	Cornelia
+MSG_MAP_NAME_10	Western Keep
+MSG_MAP_NAME_11	Pravoka
+MSG_MAP_NAME_12	Melmond
+MSG_MAP_NAME_13	Lufenia
+MSG_MAP_NAME_14	Cavern of Earth
+MSG_MAP_NAME_15	Chaos Shrine
+MSG_MAP_NAME_16	Giant's Cave
+MSG_MAP_NAME_17	Mount Gulg
+MSG_MAP_NAME_18	Sage's Cave
+MSG_MAP_NAME_19	Cavern of Ice
+MSG_MAP_NAME_20	Citadel of Trials
+MSG_MAP_NAME_21	Waterfall Cavern
+MSG_MAP_NAME_22	Dragon Caves
+MSG_MAP_NAME_23	Mount Duergar
+MSG_MAP_NAME_24	Marsh Cave
+MSG_MAP_NAME_25	Matoya's Cave
+MSG_MAP_NAME_26	Mirage Tower
+MSG_MAP_NAME_27	Sunken Shrine
+MSG_MAP_NAME_28	Flying Fortress
+MSGARA_NAME_01	B1
+MSGARA_NAME_02	B2
+MSGARA_NAME_03	B3
+MSGARA_NAME_04	B4
+MSGARA_NAME_05	B5
+MSGARA_NAME_06	1F
+MSGARA_NAME_07	2F
+MSGARA_NAME_08	3F
+MSGARA_NAME_09	4F
+MSGARA_NAME_10	5F
+MSGARA_NAME_11	Inn
+MSGARA_NAME_12	Senjata
+MSGARA_NAME_13	Baju Zinrah
+MSGARA_NAME_14	Item
+MSGARA_NAME_15	Sihir Putih
+MSGARA_NAME_16	Sihir Hitam
+MSG_NAME_LIST_01	Aeneas
+MSG_NAME_LIST_02	Andii
+MSG_NAME_LIST_03	Edan
+MSG_NAME_LIST_04	Arael
+MSG_NAME_LIST_05	Glitz
+MSG_NAME_LIST_06	Clair
+MSG_NAME_LIST_07	Kaili
+MSG_NAME_LIST_08	Corrad
+MSG_NAME_LIST_09	Seren
+MSG_NAME_LIST_10	Franke
+MSG_NAME_LIST_11	Morgan
+MSG_NAME_LIST_12	Yubert
+MSG_NAME_LIST_13	Rilee
+MSG_NAME_LIST_14	Ryco
+MSG_NAME_LIST_15	Rukus
+MSG_NAME_LIST_16	Luce
+MSG_NAME_LIST_17	Rae
+MSG_NAME_LIST_18	Rion
+MSG_NAME_LIST_19	Robyn
+MSG_NAME_LIST_20	Laurus
+MSG_SYSTEM_001	Tutup
+MSG_SYSTEM_002	Kembali
+MSG_SYSTEM_003	Ya
+MSG_SYSTEM_004	Tidak
+MSG_SYSTEM_010	/
+MSG_SYSTEM_011	(HALF_COLON)
+MSG_SYSTEM_015	x
+MSG_SYSTEM_017	Tak ada efek.
+MSG_SYSTEM_018	Berhasil Kabur.
+MSG_SYSTEM_019	Tidak bisa kabur!
+MSG_SYSTEM_020	Serangan Pendahuluan!
+MSG_SYSTEM_021	Disergap!
+MSG_SYSTEM_022	Tim telah dikalahkan.
+MSG_SYSTEM_023	Dapat Gil
+MSG_SYSTEM_024	Dapat EXP
+MSG_SYSTEM_025	Items
+MSG_SYSTEM_026	Next
+MSG_SYSTEM_027	Tutup
+MSG_SYSTEM_028	NAIK LEVEL
+MSG_SYSTEM_029	Serang
+MSG_SYSTEM_030	Tahan
+MSG_SYSTEM_031	Equip
+MSG_SYSTEM_032	Kabur
+MSG_SYSTEM_033	Membatu
+MSG_SYSTEM_034	Keracunan
+MSG_SYSTEM_035	Buta
+MSG_SYSTEM_036	Lumpuh
+MSG_SYSTEM_037	Tidur
+MSG_SYSTEM_038	Bisu
+MSG_SYSTEM_039	KO
+MSG_SYSTEM_040	MISS
+MSG_SYSTEM_041	HIT
+MSG_SYSTEM_288	HITS
+MSG_SYSTEM_042	Barang
+MSG_SYSTEM_043	Sihir
+MSG_SYSTEM_044	Perlengkapan
+MSG_SYSTEM_045	Status
+MSG_SYSTEM_046	Formasi
+MSG_SYSTEM_047	Konfigurasi
+MSG_SYSTEM_048	Simpan cepat
+MSG_SYSTEM_049	Simpan
+MSG_SYSTEM_375	Muat Data
+MSG_SYSTEM_050	Gil
+MSG_SYSTEM_051	Waktu
+MSG_SYSTEM_052	Lv.
+MSG_SYSTEM_053	HP
+MSG_SYSTEM_283	MP
+MSG_SYSTEM_054	Barang Penting
+MSG_SYSTEM_055	Sortir
+MSG_SYSTEM_056	Pakai
+MSG_SYSTEM_057	(STATUS_NAME) +(VALUE_NUM)
+MSG_SYSTEM_058	(STATUS_NAME) -(VALUE_NUM)
+MSG_SYSTEM_059	(HALF_SPACE)
+MSG_SYSTEM_060	Tidak ada item.
+MSG_SYSTEM_061	Tidak ada barang penting.
+MSG_SYSTEM_293	Kau tidak punya item apapun yang bisa dipakai di pertarungan.
+MSG_SYSTEM_279	Tidak ada rekan tim yang bisa memakai ini sekarang.
+MSG_SYSTEM_063	Buang
+MSG_SYSTEM_064	Buang mantra yang dipilih?
+MSG_SYSTEM_065	Tidak bisa pakai sihir.
+MSG_SYSTEM_066	Optimal
+MSG_SYSTEM_067	Lepas
+MSG_SYSTEM_068	Lepas Semua
+MSG_SYSTEM_069	Kosong
+MSG_SYSTEM_070	Tidak ada
+MSG_SYSTEM_071	Senjata
+MSG_SYSTEM_072	Perisai
+MSG_SYSTEM_073	Helm
+MSG_SYSTEM_074	Baju zirah
+MSG_SYSTEM_075	Sarung tangan
+MSG_SYSTEM_077	EXP saat ini
+MSG_SYSTEM_078	Level Berikutnya
+MSG_SYSTEM_079	Kekuatan
+MSG_SYSTEM_080	Kelincahan
+MSG_SYSTEM_081	Kecerdasan
+MSG_SYSTEM_082	Stamina
+MSG_SYSTEM_083	Hoki
+MSG_SYSTEM_084	Serangan
+MSG_SYSTEM_085	Akurasi
+MSG_SYSTEM_086	Pertahanan
+MSG_SYSTEM_087	Hindaran
+MSG_SYSTEM_088	Perintah
+MSG_SYSTEM_089	Berkas
+MSG_SYSTEM_091	Kosong
+MSG_SYSTEM_298	MM/dd/yyyy(FULL_SPACE)H:mm
+MSG_SYSTEM_093	Pilih target
+MSG_SYSTEM_094	Seluruh rekan
+MSG_SYSTEM_095	Satu rekan
+MSG_SYSTEM_096	Semua musuh
+MSG_SYSTEM_097	Satu musuh
+MSG_SYSTEM_098	Semua
+MSG_SYSTEM_099	Kontrol
+MSG_SYSTEM_100	Perintah lain
+MSG_SYSTEM_101	Ganti Perlengkapan
+MSG_SYSTEM_102	Item
+MSG_SYSTEM_103	Pilih
+MSG_SYSTEM_104	Scroll Page
+MSG_SYSTEM_105	Tutup Menu
+MSG_SYSTEM_106	Batal
+MSG_SYSTEM_107	Lihat Deskripsi
+MSG_SYSTEM_362	Mendarat
+MSG_SYSTEM_285	Perbesar
+MSG_SYSTEM_286	Perkecil
+MSG_SYSTEM_287	Bergerak
+MSG_SYSTEM_108	Custom
+MSG_SYSTEM_299	Senjata
+MSG_SYSTEM_109	Baju Zirah
+MSG_SYSTEM_110	Nama
+MSG_SYSTEM_111	Pilih dan urut item sendiri.
+MSG_SYSTEM_112	Atur barang dengan item sekali-pakai dahulu.
+MSG_SYSTEM_113	Atur barang dengan senjata terlebih dahulu.
+MSG_SYSTEM_114	Atur barang dengan baju zirah terlebih dahulu.
+MSG_SYSTEM_115	
+MSG_SYSTEM_116	Jeda/Mulai Ulang
+MSG_SYSTEM_118	Target Musuh: Semua/Satuan
+MSG_SYSTEM_119	Target Rekan: Semua/Satuan
+MSG_SYSTEM_120	List: Page Up
+MSG_SYSTEM_121	List: Page Down
+MSG_SYSTEM_123	Mulai/Hentikan Auto-Battle
+MSG_SYSTEM_124	Jeda/Restart
+MSG_SYSTEM_126	Kembali/Batal
+MSG_SYSTEM_127	Ganti ke Ubah Perlengkapan
+MSG_SYSTEM_128	Ganti ke Item
+MSG_SYSTEM_129	Target Semua
+MSG_SYSTEM_130	Target Satuan
+MSG_SYSTEM_131	Pulihkan Setelan Awal
+MSG_SYSTEM_133	Ganti
+MSG_SYSTEM_134	Selamat datang!
+MSG_SYSTEM_139	Berapa banyak yang anda inginkan?
+MSG_SYSTEM_142	Apa yang ingin anda jual?
+MSG_SYSTEM_143	Terima kasih!
+MSG_SYSTEM_144	Menemukan yang anda suka?
+MSG_SYSTEM_150	Terima kasih!
+MSG_SYSTEM_155	Lupakan (FG_MAGC_N) dan pelajari (LE_MAGC_N)?
+MSG_SYSTEM_156	Pelajari (MAGC_N)?
+MSG_SYSTEM_157	Beli mantra ini?
+MSG_SYSTEM_158	Senjata
+MSG_SYSTEM_159	Baju Zirah
+MSG_SYSTEM_160	Items
+MSG_SYSTEM_161	Sihir Putih
+MSG_SYSTEM_162	Sihir Hitam
+MSG_SYSTEM_337	Gerobak
+MSG_SYSTEM_163	Harga
+MSG_SYSTEM_164	Nomor
+MSG_SYSTEM_165	Nomor
+MSG_SYSTEM_166	Total
+MSG_SYSTEM_167	Lv. (MAGC_L) Magic
+MSG_SYSTEM_168	Cannot learn
+MSG_SYSTEM_169	Dipelajari
+MSG_SYSTEM_171	Beli
+MSG_SYSTEM_172	Jual
+MSG_SYSTEM_173	Keluar
+MSG_SYSTEM_174	Stok
+MSG_SYSTEM_175	Dipakai
+MSG_SYSTEM_176	Berat
+MSG_SYSTEM_177	Game Baru
+MSG_SYSTEM_178	Memuat Game
+MSG_SYSTEM_179	TAP TO START
+MSG_SYSTEM_180	TEKAN SEMBARANG TOMBOL
+MSG_SYSTEM_CS_0_039	PRESS ANY BUTTON
+MSG_SYSTEM_CS_0_040	PRESS ANY BUTTON
+MSG_SYSTEM_181	©SQUARE ENIX CO., LTD. All Rights Reserved.\nLogo & Ilustrasi Gambar: ©YOSHITAKA AMANO\nMod by ChoiDongSubi tidak mendukung Bajakan, Belilah di steam!
+MSG_SYSTEM_183	Tentukan nama dan kelas tiap karakter.
+MSG_SYSTEM_184	Konfirmasi
+MSG_SYSTEM_185	Selesai
+MSG_SYSTEM_187	Anda harus menamai semua karakter.
+MSG_SYSTEM_188	Mulai game dengan tim ini?
+MSG_SYSTEM_190	Pilih kelas karakter.
+MSG_SYSTEM_191	Beri nama untuk karakter.
+MSG_SYSTEM_281	*Hingga 6 karakter simbol jepang/korea/dll atau 12 huruf
+MSG_SYSTEM_192	Gunakan nama ini?
+MSG_SYSTEM_193	Menamai-otomatis
+MSG_SYSTEM_195	*Beberapa karakter dan simbol mungkin tidak ditampilkan dengan benar.
+MSG_SYSTEM_196	Kembali ke layar judul. Setingan tidak akan disimpan. Lanjutkan?
+MSG_SYSTEM_197	Kelas
+MSG_SYSTEM_198	Pilih kelas.
+MSG_SYSTEM_199	Beri nama.
+MSG_SYSTEM_200	Extras
+MSG_SYSTEM_201	Pengaturan
+MSG_SYSTEM_202	Bestiary
+MSG_SYSTEM_376	Cek monster mana yang kau kalahkan.
+MSG_SYSTEM_203	Musik Player
+MSG_SYSTEM_206	Privacy Policy
+MSG_SYSTEM_207	Lisensi
+MSG_SYSTEM_282	Galeri
+MSG_SYSTEM_208	Peti dibuka
+MSG_SYSTEM_209	Item
+MSG_SYSTEM_210	Notifikasi
+MSG_SYSTEM_284	Tap Mode
+MSG_SYSTEM_212	Save berhasil.
+MSG_SYSTEM_213	Timpa save data?
+MSG_SYSTEM_289	Save data korup.
+MSG_SYSTEM_290	Data tidak bisa disimpan.
+MSG_SYSTEM_215	Autosave
+MSG_SYSTEM_216	Quick Save
+MSG_SYSTEM_295	Game Sudah Tamat
+MSG_SYSTEM_217	Simpan progresmu?
+MSG_SYSTEM_218	Quick Save selesai.
+MSG_SYSTEM_291	Data Quick Save korup.
+MSG_SYSTEM_292	Data Quick Save tidak bisa disimpan.
+MSG_SYSTEM_370	Ruang penyimpanan tidak cukup untuk bermain game. Tolong hapus beberapa file.
+MSG_SYSTEM_219	Mulai bermain menggunakan data ini?
+MSG_SYSTEM_383	Muat file data ini?
+MSG_SYSTEM_220	Simpan Data Permainan Yang Tamat?
+MSG_SYSTEM_221	*Data tersimpan hingga di Boss Terakhir.
+MSG_SYSTEM_222	Simpan berhasil. Kembali ke Menu Judul?
+MSG_SYSTEM_223	Game Data yang Tamat tidak tersimpan. Kembali ke Menu Judul?
+MSG_SYSTEM_381	Menyimpan
+MSG_SYSTEM_228	Lokasi sekarang
+MSG_SYSTEM_229	Ship
+MSG_SYSTEM_230	Airship
+MSG_SYSTEM_335	Mulai dari save data terbaru?
+MSG_CFG_INF_01	Sistem
+MSG_CFG_INF_02	Cursor Memory
+MSG_CFG_INF_03	Auto-Battle lanjutan
+MSG_CFG_INF_05	Setingan Bahasa
+MSG_CFG_INF_06	Ke Layar Judul
+MSG_CFG_INF_160	Lanjutkan Pertarungan
+MSG_CFG_INF_07	Keluar Permainan
+MSG_CFG_INF_93	Setelan Tampilan
+MSG_CFG_INF_09	Mode
+MSG_CFG_INF_94	Resolusi
+MSG_CFG_INF_153	Tampilan Grafik
+MSG_CFG_INF_11	Kecerahan
+MSG_CFG_INF_12	Suara
+MSG_CFG_INF_13	Master Volume
+MSG_CFG_INF_14	BGM Volume
+MSG_CFG_INF_15	SFX Volume
+MSG_CFG_INF_16	Jenis BGM
+MSG_CFG_INF_161	Setelan Suara
+MSG_CFG_INF_162	Gaya Font
+MSG_CFG_INF_95	Nyalakan ingat lokasi kursor nyala atau mati.
+MSG_CFG_INF_96	Atur auto-battle selalu nyala di pertarungan selanjutnya.
+MSG_CFG_INF_99	Atur kecerahan layar.
+MSG_CFG_INF_100	Atur volume untuk keseluruhan game.
+MSG_CFG_INF_101	Atur volume untuk musik latar belakang.
+MSG_CFG_INF_102	Atur volume untuk efek suara.
+MSG_CFG_INF_103	Ganti tipe musik latar belakang.
+MSG_CFG_INF_104	Atur kontrol pada gamepad.
+MSG_CFG_INF_105	Atur kontrol pada keyboard.
+MSG_CFG_INF_106	Kembali ke Menu Judul. Proses yang tidak disimpan akan hilang.
+MSG_CFG_INF_107	Keluar permainan. Proses yang tidak disimpan akan hilang.
+MSG_CFG_INF_108	Kontrol Gamepad akan kembali ke setingan awal.
+MSG_CFG_INF_109	Kontrol Keyboard akan kembali ke setingan awal.
+MSG_CFG_INF_158	Atur grafik pada layar.
+MSG_CFG_INF_165	Atur font teks pada game.
+MSG_CFG_INF_166	Terapkan perubahan setingan?
+MSG_CFG_INF_168	Perubahan tersimpan.
+MSG_CFG_INF_18	Setelan Gamepad
+MSG_CFG_INF_19	Konfirmasi
+MSG_CFG_INF_21	Buka/Tutup Menu
+MSG_CFG_INF_23	Page Up
+MSG_CFG_INF_24	Page Down
+MSG_CFG_INF_25	Ganti Rekan Member (Kiri)
+MSG_CFG_INF_26	Ganti Rekan Member (Kanan)
+MSG_CFG_INF_28	Setelan Keyboard
+MSG_CFG_INF_29	Ke Atas
+MSG_CFG_INF_30	Ke Bawah
+MSG_CFG_INF_31	Ke Kiri
+MSG_CFG_INF_32	Ke Kanan
+MSG_CFG_INF_135	Keyboard
+MSG_CFG_INF_136	Mouse
+MSG_CFG_INF_33	Kontrol Gamepad
+MSG_CFG_INF_110	Lari (tekan dan tahan)
+MSG_CFG_INF_169	Jalan (tekan dan tahan saat bergerak)
+MSG_CFG_INF_113	Auto-Battle Nyala/Mati
+MSG_CFG_INF_114	Buka/Tutup Peta
+MSG_CFG_INF_115	Peta-mini Nyala/Mati
+MSG_CFG_INF_148	Jeda Pertarungan
+MSG_CFG_INF_34	Kontrol Keyboard
+MSG_CFG_INF_116	Scroll
+MSG_CFG_INF_117	Field Menu
+MSG_CFG_INF_118	Menu
+MSG_CFG_INF_119	Peta
+MSG_CFG_INF_120	Kontrol Pergerakan
+MSG_CFG_INF_121	Bicara
+MSG_CFG_INF_137	Interaksi
+MSG_CFG_INF_123	Battle menu
+MSG_CFG_INF_159	Kecepatan Gerak
+MSG_CFG_INF_35	Field Menu Display
+MSG_CFG_INF_37	Directional Pad Display
+MSG_CFG_INF_38	Menu Display
+MSG_CFG_INF_39	Menu Bar Display
+MSG_CFG_INF_40	Tampilan UI Pertarungan
+MSG_CFG_INF_41	Tampilan Perintah Pertarungan
+MSG_CFG_INF_154	Grafik
+MSG_CFG_INF_42	Kontrol
+MSG_CFG_INF_43	On
+MSG_CFG_INF_44	Off
+MSG_CFG_INF_45	Kiri
+MSG_CFG_INF_46	Kanan
+MSG_CFG_INF_156	Standar
+MSG_CFG_INF_157	Klasik
+MSG_CFG_INF_48	Sangat lambat
+MSG_CFG_INF_49	Lambat
+MSG_CFG_INF_50	Normal
+MSG_CFG_INF_51	Cepat
+MSG_CFG_INF_52	Sangat Cepat
+MSG_CFG_INF_129	Bahasa
+MSG_CFG_INF_53	日本語 (Japanese)
+MSG_CFG_INF_54	Indonesia
+MSG_CFG_INF_55	Français (French)
+MSG_CFG_INF_56	Italiano (Italian)
+MSG_CFG_INF_57	Deutsch (German)
+MSG_CFG_INF_58	Español (Spanish)
+MSG_CFG_INF_59	한국어 (Korean)
+MSG_CFG_INF_60	繁體中文 (Traditional Chinese)
+MSG_CFG_INF_61	简体中文 (Simplified Chinese)
+MSG_CFG_INF_62	русский (Russian)
+MSG_CFG_INF_63	ภาษาไทย (Thai)
+MSG_CFG_INF_64	Português brasileiro (Brazilian Portuguese)
+MSG_CFG_INF_66	Layar Penuh
+MSG_CFG_INF_67	Windowed
+MSG_CFG_INF_68	Borderless Windowed
+MSG_CFG_INF_73	Original
+MSG_CFG_INF_74	Arrangement
+MSG_CFG_INF_163	Modern
+MSG_CFG_INF_164	Klasik
+MSG_CFG_INF_76	Ganti ke bahasa yang dipilih?
+MSG_CFG_INF_130	*Permainan akan dimuat ulang setelah merubah setelan.
+MSG_CFG_INF_78	Terapkan setelan layar ini?
+MSG_CFG_INF_89	Kembali ke layar judul.
+MSG_CFG_INF_131	Pengaturan yang tidak tersimpan akan dibuang.
+MSG_CFG_INF_132	Lanjutkan?
+MSG_CFG_INF_155	Pilih bahasa.
+MSG_SYSTEM_231	Keluar permainan.
+MSG_SYSTEM_234	???
+MSG_SYSTEM_235	Pertahanan Sihir
+MSG_SYSTEM_238	Kelemahan
+MSG_SYSTEM_239	Tidak ada
+MSG_SYSTEM_240	Fire
+MSG_SYSTEM_241	Ice
+MSG_SYSTEM_242	Lightning
+MSG_SYSTEM_243	Dia
+MSG_SYSTEM_245	Spirit
+MSG_SYSTEM_247	Earth
+MSG_SYSTEM_248	Time
+MSG_SYSTEM_301	Instant Death
+MSG_SYSTEM_302	Poison
+MSG_SYSTEM_336	Confuse
+MSG_SYSTEM_249	Dikalahkan
+MSG_SYSTEM_250	Dihadapi
+MSG_SYSTEM_304	Tampilan Peta
+MSG_SYSTEM_305	Quick Scroll
+MSG_SYSTEM_357	Scroll
+MSG_SYSTEM_306	Ganti Gambar
+MSG_SYSTEM_358	Ganti Peta
+MSG_SYSTEM_307	Konfirmasi
+MSG_SYSTEM_379	Lawan
+MSG_SYSTEM_380	Akhiri Pertarungan
+MSG_SYSTEM_308	Tempat Spawn
+MSG_SYSTEM_309	Tahan Serangan
+MSG_SYSTEM_310	Tipe
+MSG_SYSTEM_311	Regenerative
+MSG_SYSTEM_312	Mage
+MSG_SYSTEM_313	Aquatic
+MSG_SYSTEM_314	Beast
+MSG_SYSTEM_315	Undead
+MSG_SYSTEM_316	Giant
+MSG_SYSTEM_317	Dragon
+MSG_SYSTEM_318	Magic
+MSG_SYSTEM_319	Pilih gambar untuk melihat.
+MSG_SYSTEM_320	Sembunyikan Teks
+MSG_SYSTEM_321	AR Battle
+MSG_SYSTEM_361	AR Mode
+MSG_SYSTEM_322	Camera On
+MSG_SYSTEM_323	Camera Off
+MSG_SYSTEM_324	Ganti Formasi Musuh
+MSG_SYSTEM_325	Mulai Pertarungan
+MSG_SYSTEM_326	Sembunyikan Menu
+MSG_SYSTEM_327	Allow FINAL FANTASY to access your photos?
+MSG_SYSTEM_328	Allow
+MSG_SYSTEM_329	Deny
+MSG_SYSTEM_355	End AR Battle?
+MSG_SYSTEM_367	The AR feature of this app uses the camera. Please allow the app access to the camera function.
+MSG_SYSTEM_368	The app currently does not have access to the camera. In order to use the AR feature, please allow the app access to the camera function.
+MSG_SYSTEM_369	If you opt to change the app's settings at a later time, please allow the app access to the camera function from the settings on your device.
+MSG_SYSTEM_371	The image from your camera will serve as the background for the battle.
+MSG_SYSTEM_330	Pilih lagu untuk dimainkan.
+MSG_SYSTEM_331	Putar
+MSG_SYSTEM_332	Jeda
+MSG_SYSTEM_333	Mainkan semua Nyala
+MSG_SYSTEM_334	Mainkan semua Mati
+MSG_SYSTEM_359	Mainkan Semua
+MSG_SYSTEM_374	Ganti versi musik
+MSG_SYSTEM_251	Main 15 Puzzle?
+MSG_SYSTEM_252	Keluar
+MSG_SYSTEM_266	Keluar 15 Puzzle?
+MSG_SYSTEM_300	Lanjutkan 15 Puzzle?
+MSG_PC_KEY_CONFIG_01	Backspace
+MSG_PC_KEY_CONFIG_02	Enter
+MSG_PC_KEY_CONFIG_03	Shift (L)
+MSG_PC_KEY_CONFIG_04	Shift (R)
+MSG_PC_KEY_CONFIG_05	Alt (L)
+MSG_PC_KEY_CONFIG_06	Alt (R)
+MSG_PC_KEY_CONFIG_07	Tab
+MSG_PC_KEY_CONFIG_08	Caps Lock
+MSG_PC_KEY_CONFIG_09	Space
+MSG_PC_KEY_CONFIG_10	Insert
+MSG_PC_KEY_CONFIG_11	Home
+MSG_PC_KEY_CONFIG_12	Delete
+MSG_PC_KEY_CONFIG_13	Pause/Break
+MSG_PC_KEY_CONFIG_14	Scroll Lock
+MSG_PC_KEY_CONFIG_15	Num Enter
+MSG_SYSTEM_338	Cloud Save Function
+MSG_SYSTEM_339	Upload
+MSG_SYSTEM_340	Download
+MSG_SYSTEM_341	Local Save Files
+MSG_SYSTEM_342	Cloud Save Files
+MSG_SYSTEM_356	Details
+MSG_SYSTEM_343	You can back up your save files to the cloud.
+MSG_SYSTEM_344	Upload all local save files and overwrite the cloud data.
+MSG_SYSTEM_345	Download all cloud save files and overwrite local save data.
+MSG_SYSTEM_346	All save files will be uploaded to the cloud.
+MSG_SYSTEM_347	All cloud save files will be overwritten.
+MSG_SYSTEM_348	Upload to the cloud complete.
+MSG_SYSTEM_349	Upload to the cloud has failed.
+MSG_SYSTEM_350	Please check your internet connectivity.
+MSG_SYSTEM_351	All save files will be downloaded from the cloud.
+MSG_SYSTEM_352	All local save files will be overwritten.
+MSG_SYSTEM_353	Download from the cloud complete.
+MSG_SYSTEM_354	Download from the cloud has failed.
+MSG_SYSTEM_363	Syncing...
+MSG_SYSTEM_364	Data sync failed.
+MSG_SYSTEM_365	Network failure.
+MSG_SYSTEM_366	Retry
+MSG_SYSTEM_360	Sedang Memuat
+MSG_SYSTEM_372	License verification failed. The app will close.
+MSG_SYSTEM_373	Please check your device's settings and internet connection and restart the app.
+MSG_SYSTEM_377	Skip
+MSG_SYSTEM_378	Lewati scene?
+MSG_SYSTEM_382	Game tidak dapat berjalan saat resolusi layar telah berubah. Mohon kembalikan ke resolusi layar awal atau mulai ulang gamenya untuk bermain.
+MSG_SYSTEM_CS_0_001	Select button control settings.
+MSG_SYSTEM_CS_0_002	Kontrol tombol akan kembali ke setelan awal.
+MSG_SYSTEM_CS_0_003	Setelan Kontrol
+MSG_SYSTEM_CS_0_004	Cek Kontrol
+MSG_SYSTEM_CS_0_005	Boost
+MSG_SYSTEM_CS_0_025	Default Speed
+MSG_SYSTEM_CS_0_006	Mengubah keseimbangan dalam game. Harap diperhatikan hal ini mempengaruhi proses dalam game.
+MSG_SYSTEM_CS_0_026	Mengubah kecepatan pergerakan awal di dalam desa dan dungeon.
+MSG_SYSTEM_CS_0_007	Encounters
+MSG_SYSTEM_CS_0_008	EXP
+MSG_SYSTEM_CS_0_009	Gil
+MSG_SYSTEM_CS_0_010	0x
+MSG_SYSTEM_CS_0_011	0.5x
+MSG_SYSTEM_CS_0_012	1x
+MSG_SYSTEM_CS_0_013	2x
+MSG_SYSTEM_CS_0_014	4x
+MSG_SYSTEM_CS_0_027	Jalan
+MSG_SYSTEM_CS_0_028	Lari
+MSG_SYSTEM_CS_0_015	Mengubah dunia menjadi tanpa musuh. Musuh Special tidak berefek.
+MSG_SYSTEM_CS_0_016	Mengubah pendapatan EXP yang didapat saat pertarungan.
+MSG_SYSTEM_CS_0_017	Mengubah pendapatan GIL yang didapat saat pertarungan
+MSG_SYSTEM_CS_0_019	Encounters On
+MSG_SYSTEM_CS_0_020	Encounters Off
+MSG_SYSTEM_CS_0_021	Default Speed: Lari
+MSG_SYSTEM_CS_0_022	Default Speed: Jalan
+MSG_SYSTEM_CS_0_023	Encounters On/Off
+MSG_SYSTEM_CS_0_024	Default Speed: Jalan/Lari
+MSG_SYSTEM_CS_0_036	Menu Jeda
+MSG_SYSTEM_CS_0_037	JEDA
+MSG_SYSTEM_CS_0_038	Kembali ke permainan
+MSG_SYSTEM_CS_0_035	© 1987, 2023 SQUARE ENIX CO., LTD. All Rights Reserved.\nLOGO & ILUSTRASI GAMBAR: © 1987, 2007 YOSHITAKA AMANO\nTidak mendukung Game Bajakan terimakasih~
+MSG_SYSTEM_CS_0_041	Game ini menggunakan fitur autosave.\nTolong jangan matikan permainan saat ikon dibawah ditampilkan.
+MSG_SYSTEM_CS_0_029	
+MSG_SYSTEM_CS_0_030	
+MSG_SYSTEM_CS_0_031	
+MSG_SYSTEM_CS_0_032	
+MSG_SYSTEM_CS_0_033	
+MSG_SYSTEM_CS_0_034	
+MSG_CFG_INF_CS_0_001	(Japanese)
+MSG_CFG_INF_CS_0_002	(Mod Indonesia)
+MSG_CFG_INF_CS_0_003	(French)
+MSG_CFG_INF_CS_0_004	(Italian)
+MSG_CFG_INF_CS_0_005	(German)
+MSG_CFG_INF_CS_0_006	(Spanish)
+MSG_CFG_INF_CS_0_007	(Korean)
+MSG_CFG_INF_CS_0_008	(Traditional Chinese)
+MSG_CFG_INF_CS_0_009	(Simplified Chinese)
+MSG_CFG_INF_CS_0_010	(Russian)
+MSG_CFG_INF_CS_0_011	(Thai)
+MSG_CFG_INF_CS_0_012	(Brazilian Portuguese)
+MSG_TOUCHGAMEPAD_01	Koneksi Gamepad terputus.
+MSG_TOUCHGAMEPAD_02	Permainan akan dilanjutkan saat gamepad dihubungkan ulang.
+MSG_TOUCHGAMEPAD_03	Tekan "Ya" untuk mengubah kontrol touchpad dan memulai ulang permainan setelah autosave berhasil.
+MSG_TOUCHGAMEPAD_05	*Diperhatikan kalau autosave tidak akan berjalan saat pertarungan atau cutscenes.
+MSG_TOUCHGAMEPAD_06	Gamepad sudah tersambung.
+MSG_TOUCHGAMEPAD_07	Saat kontrol diubah, permainan akan dimuat ulang setelah autosave berhasil.
+MSG_TOUCHGAMEPAD_10	Permainan saat ini di atur kedalam kontrol gamepad.
+MSG_TOUCHGAMEPAD_11	Permainan saat ini di atur kedalam kontrol touchpad.
+MSG_TOUCHGAMEPAD_12	Ganti kedalam kontrol gamepad?
+MSG_TOUCHGAMEPAD_13	Ganti kedalam kontrol touchpad?
+MSG_TOUCHGAMEPAD_14	Gamepad tidak tersambung.
+MSG_TOUCHGAMEPAD_15	Gamepad Nyala/Mati
+MSG_TOUCHGAMEPAD_16	Kontrol Gamepad
+MSG_TOUCHGAMEPAD_17	Kamu bisa mengubah kontrol gamepad.
+MSG_TOUCHGAMEPAD_18	*Permainan akan dimuat ulang setelah kontrol diganti.
+MSG_TOUCHGAMEPAD_19	Kamu bisa mengembalikan ke kontrol touchpad.
+

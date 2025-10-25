@@ -1,0 +1,454 @@
+SPEAKER_01	???
+SPEAKER_02	Astos
+SPEAKER_03	Unne
+SPEAKER_04	Garland
+SPEAKER_05	Koppe
+SPEAKER_06	Sadda
+SPEAKER_07	Jayne
+SPEAKER_08	Smyth
+SPEAKER_09	Sarah
+SPEAKER_10	Healer
+SPEAKER_11	Nerrick
+SPEAKER_12	Bahamut
+SPEAKER_13	Vampire
+SPEAKER_14	Bikke
+SPEAKER_15	Matoya
+SPEAKER_16	Lukahn
+SPEAKER_17	Watts
+SPEAKER_18	The Prince
+SPEAKER_19	Sang Raja
+SPEAKER_20	Kanselir
+MSG_OP_01	Dunia terselimuti kegelapan.
+MSG_OP_02	Tidak ada lagi angin...
+MSG_OP_07	Lautan bergelora...
+MSG_OP_08	Bumi membusuk...
+MSG_OP_03	Tapi manusia percaya pada ramalan, dan dengan sabar menunggu
+MSG_OP_04	"Saat kegelapan menyelimuti dunia, 4 petarung cahaya akan datang."
+MSG_OP_05	Setelah perjalanan panjang, akhirnya muncul 4 pengembara muda...
+MSG_OP_06	...dan di tangan mereka terdapat masing-masing sebuah kristal.
+MSG_KON_CTY_01	Ini Cornelia, kota impian.
+MSG_KON_CTY_02	Hai yang disana! aku adalah seorang penari! Apa itu? Kamu mau berdansa denganku? Hee hee!
+MSG_KON_CTY_03	Jadi, kenapa kamu masih disini?<P>\nBukankah kamu seharusnya menyebrangi Jembatan di utara itu? Kamu pasti sangat ingin berdansa denganku. Hee hee!
+MSG_KON_CTY_04	Pravoka adalah kota pelabuhan. Para pirate disana pasti memiliki kapal.
+MSG_KON_CTY_05	Sudahkah kalian bertemu Matoya? Dia mempunyai banyak sekali masalah semenjak dia kehilangan penglihatannya.<P>\nMereka bilang dia hidup diantara jembatan, jauh, jauh di utara (setelah jembatan, lurus aja ke atas nanti ketemu kok).
+MSG_KON_CTY_06	Sudah pernahkah kamu pergi ke Western Keep?<P>\nKata mereka crown dari Marsh Cave dapat mengembalikan Penjagaan yang telah jatuh...
+MSG_KON_CTY_07	Hey! Bukankah seharusnya kamu membawa crown itu untuk Raja dari Western Keep?<P>\nMeskipun ada hal yang aneh dan sedang terjadi disana...
+MSG_KON_CTY_08	Crystal Eye Matoya telah dicuri dan dia masih belum mendapatkannya kembali.
+MSG_KON_CTY_09	Menurut saya kamu bisa menggunakan sentakan tonik untuk membangunkan Pangeran Elf.
+MSG_KON_CTY_10	Menurut rumor, kamu bisa menuju ke ruang terkunci di Kastil Cornelia apabila kamu memiliki mystic key.
+MSG_KON_CTY_11	Nerrick si dwarf saat ini sedang (mencari) bahan peledak. Saya bertanya-tanya apa yang akan dia lakukan dengannya?
+MSG_KON_CTY_12	Aku tidak tahu apa lagi yang harus aku katakan kepadamu... Bagaimana kalau kita berdansa? Bagaimana menurutmu?
+MSG_KON_CTY_13	Kembalikanlah kristal pada kebaikan...
+MSG_KON_CTY_14	Oh, tolong... Kau harus selamatkan sang putri.
+MSG_KON_CTY_15	Seorang penyihir bernama Matoya tinggal di utara Cornelia.
+MSG_KON_CTY_16	Lukahn yang bijaksana mengatakan sesuatu tentang menemukan bulan sabit, lalu dia langsung meninggalkan kota...
+MSG_KON_CTY_17	Kamu akan membutuhkan sebuah kapal apabila kamu ingin berlayar lebih bebas.<P>\nJika kamu mengalami kesulitan untuk mendapatkannya melalui cara yang "normal", kamu bisa bisa "meminjam" kapal pirate...
+MSG_KON_CTY_18	Saya yakin kamu dapat menyebrangi sungai apabila kamu memiliki canoe.<P>\nYa, saya yakin orang-orang bijak dari Crescent Lake mengatakan demikian.
+MSG_KON_CTY_19	Omong-omong, pernahkah kamu mendengar tentang kapal yang dapat berlayar di udara?<P>\nLevistone, benda yang dibicarakan oleh orang-orang bijak bangsa elf, memiliki sesuatu yang berhubungan dengan hal tersebut...
+MSG_KON_CTY_20	Masih ada satu hal yang menahanmu dari menjadi Petarung Cahaya Sejati yang Mulia...<P>\nKamu membutuhkan gelar yang lebih bermatabat. Pernahkah kamu memikirkan tentang hal tersebut? Ada naga di Onrac yang sangat tinggi gelarnya.
+MSG_KON_CTY_21	Jadi kamu sudah pernah menuju ke Citadel of Trials, tapi kamu masih belum memiliki token keberanian?
+MSG_KON_CTY_22	Membawa rat's tail, kemana-mana ya? Ya, menurut saya itu masih lebih baik daripada tidak sama sekali.<P>\nMungkin sudah waktunya mengunjungi Raja Naga.
+MSG_KON_CTY_23	Omong-omong, saya telah berpikir kalau "sabit" mungkin tidak berhubungan dengan bulan.<P>\nSaya berpikir kalau sabit itu menggambarkan tubuh air di sekitar desa Crescent Lake... Hanya pikiran.
+MSG_KON_CTY_24	Sayangnya sudah tidak ada lagi yang bisa saya katakan kepadamu.<P>\nMengembalikan cahaya kepada salah satu kristal mungkin bisa membuat sesuatu terjadi-tapi siapa tahu?
+MSG_KON_CTY_25	Sang raja mempercayai ramalan Lukahn...<P>\n...bahwa Para Petarung Cahaya akan datang untuk menyelamatkan sang tuan putri
+MSG_KON_CTY_27	Tolong selamatkan Lady Sarah!
+MSG_KON_CTY_28	Kata mereka penglihatan Matoya tidaklah terlalu tajam. Dia tidak dapat melihat sama sekali tanpa Crystal Eye-nya.
+MSG_KON_CTY_29	Saya dulu hidup di timur jauh dari sini di kota Pelabuhan Pravoka.<P>\nBelakangan ini saya dengar telah berubah menjadi sarang pirate.
+MSG_KON_CTY_30	Sebuah sumur. Sepertinya kamu bisa menuruninya, tapi sayangnya kamu tidak bisa. Sungguh.
+MSG_KON_CTY_31	Ayo kita lihat refleksi wajahmu di air...<P>\nUgh! Wajahmu kotor! Cucilah Wajahmu!
+MSG_MAP0A01_10	Sang raja sedang mencari Para Petarung Cahaya yang diramalkan.<P>\nAh! Kristal itu! Kamu harus menemui sang raja sekarang juga!
+MSG_KON_INN_01	Saya akan sangat bahagia untuk mengajari kamu tentang perlengkapan. Apakah kamu mau mendengarkan?
+MSG_KON_INN_02	Perlengkapan dapat dibagi menjadi dua kategori: Senjata dan Baju Zirah.<P>\nMemakai senjata akan meningkatkan rating Serangan.<P>\nTerdapat empat tipe pelindung: perisai, helm, sarung tangan, dan baju zirah.<P>\nPelindung apapun yang kamu kenakan di badan kamu, termasuk gelang, akan diklasifikasikan sebagai baju zirah.<P>\nPerisai dipegang di satu tangan, sementara helm dikenakan di kepala.<P>\nIngatlah bahwa senjata dan baju zirah tidak akan berguna untukmu kecuali kamu memakai mereka melalui menu utama.<P>\nMemilih "Optimal" akan secara otomatis melengkapi dirimu dengan senjata dan baju baja terkuat di dalam barang-barang kamu.
+MSG_KON_INN_03	Saya dikenal sebagai pengajar yang mengajarkan tentang penggunaan sihir. Apakah anda mau mendengarkan?
+MSG_KON_INN_04	Terdapat dua sekolah sihir: Hitam dan Putih.<P>\nSihir putih terdiri dari pemulihan dan sihir perlindungan, sementara sihir hitam adalah sihir-sihir penyerangan.<P>\nSetiap level dari sihir hitam dan putih terdiri dari empat sihir yang berbeda.<P>\nAkan tetapi, setiap karakter hanya dapat mempelajari tida dari empat sihir dari setiap level sihir.<P>\nAnda dapat menggunakan perintah "Buang" untuk menghapus ingatan anda dari sihir yang telah anda pelajari.<P>\nJika anda ingin mempelajari ulang sihir yang barusan saja anda buang, anda dapat melakukannya juga.<P>\nCobalah untuk mengkombinasikan sihir yang sesuai dengan gaya bertarung anda.
+MSG_KON_INN_05	Jika kau perlu mengetahui tentang barang-barang, anda telah datang kepada orang yang tepat! Selama kamu masih disini, kenapa tidak mendengar sebentar?
+MSG_KON_INN_06	Tidak ada salahnya untuk membawa ramuan penyembuh (potion), penangkal racun (antidote) dan lain-lainnya bersamamu dalam jumlah banyak.<P>\nStock barang-barang dalam jumlah banyak akan membantu kamu menghemat sihir agar dapat digunakan pada saat dibutuhkan.<P>\nSekarang saatnya kita membicarakan tentang sleeping bags, tents, dan cottage, bisa dimulai?<P>\nTiga barang bagus ini, akan memungkinkan kamu untuk memulihkan HP dan MP. Kamu hanya bisa menggunakan barang-barang ini diluar ruangan, sayangnya.<P>\nSelain barang-barang tradisional ini, beberapa bagian dari perlengkapan bisa dipakai sebagai barang juga.<P>\nSatu-satunya cara untuk mengetahui apakah perlengkapan yang dipilih memiliki kegunaan adalah dengan mencoba jadi percobaan adalah kuncinya.<P>\nDalam perjalanan kamu, kamu akan menemukan berbagai item dikenal sebagai "barang penting"<P>\nBeberapa barang penting memiliki efek saat digunakan di lokasi yang penting.
+MSG_KON_INN_07	Apakah anda ingin berhenti sejenak untuk mendengarkan tentang monster?
+MSG_KON_INN_08	Terdapat berbagai macam tipe monster, dan berbagai tipe memiliki kelemahan yang berbeda.<P>\nMenemukan kelemahan monster akan membantu kamu untuk mendapatkan keunggulan dalam pertempuran.<P>\nSebagai contoh, monster air lemah terhadap petir.<P>\nMemanggil sihir petir (thunder) terhadap monster ini akan memberikan kerusakan besar.<P>\nBeberapa senjata juga lebih efektif melawan monster tertentu.
+MSG_KON_CAS_01	Saya adalah Jayne, Ratu dari Cornelia. Saya mohon... bawalah putriku... Sarahku... kembali kepadaku dengan selamat.
+MSG_KON_CAS_02	Saya tidak tahu lagi bagaimana caranya membalas budi, terima kasih karena telah menyelamatkan Sarah.
+MSG_KON_CAS_03	K-K-Kakkakku... Aku mau kakakku kembali!
+MSG_KON_CAS_04	Kakakku kembali! Dan ini semua berkat bantuan kamu semua, ya kan! Aku bisa menciummu!<P>\nMwah!
+MSG_KON_CAS_05	Sang raja sedang mencari Para Petarung Cahaya yang diramalkan.<P>\nK-Kristal itu! Mungkinkah..?
+MSG_KON_CAS_06	Saya telah diberikan tugas utama untuk mempertahankan Kastil Cornelia!<P>\nSejujurnya, saya sedikit gugup.
+MSG_KON_CAS_07	Yang Mulia dipenuhi dengan kesedihan, beliau mengurung dirinya didalam kamarnya. Mohon untuk tidak membuat Beliau marah.
+MSG_KON_CAS_08	P-Para Petarung Cahaya! Saya tidak dapat berterima kasih lebih dari ini karena telah menyelamatkan Lady Sarah!
+MSG_KON_CAS_09	Mohon, mohon selamatkan Lady Sarah!
+MSG_KON_CAS_10	Apakah kalian... Para Petarung Cahaya? Yang telah diramalkan oleh Lukahn?
+MSG_KON_CAS_11	Garland dulunya adalah seorang ksatria terhebat di kerajaan.<P>\nAkan tetapi kekuatan menggerogotinya, hingga dia kehilangan kesadaran akan siapa dia sesungguhnya.
+MSG_KON_CAS_12	Lute indah yang diturunkan dari generasi ke generasi kepada para putri Cornelia dikabarkan memiliki kekuatan yang unik. Lute tersebut mampu menghancurkan Gerbang Kejahatan.
+MSG_KON_CAS_13	Para leluhur kita menyegel senjata di dalam rumah harta karun ini selama empat ratus tahun yang lalu...<P>\nLalu mereka memberikan kuncinya kepada raja Elf untuk menjaganya hingga datangnya Para petarung Cahaya.
+MSG_KON_CAS_14	Rumah harta karun telah diikat dengan mystic key.
+MSG_KON_CAS_16	Waktunya telah tiba untuk menggunakan kuncinya untuk membuka pintu!<P>\nPerlengkapan yang ada didalamnya pasti akan sangat membantu kamu!
+MSG_KON_CAS_17	Para Petarung Cahaya telah datang pada akhirnya! Sudah berapa lama kami menunggu hingga datangnya hari ini!<P>\nGarland sudah bukanlah pria yang dulu pernah saya kenal...<P>\nSaya mohon kepadamu. Tolong bawa kembali anakku kepadaku secepatnya!
+MSG_KON_CAS_18	Sarah akan selalu memikirkanmu.
+MSG_KON_CAS_20	Kalau kamu mau, kamu bisa saja... Maksud saya, disini di Cornelia...<P>\nT-tidak. Bukan apa-apa kok.<P>\nKamu harus mempersiapkan diri untuk perjalananmu. Kembalikan cahaya kepada Kristal-kristal!
+MSG_KON_CAS_23	Laporan kami mengatakan, Garland merikan diri ke utara-bersama sang putri!-menuju ke Chaos Shrine!
+MSG_KON_CAS_25	Para gadis penari di kota tahu banyak informasi-informasi penting.<P>\nJikalau kamu tersesat, cobalah berbicara dengannya. Dia tahu banyak dan bisa membawa kamu kembali ke jalan yang tepat.
+MSG_KON_CAS_26	Kamu mendapatkan nitro powder.
+MSG_EKKEN_01	Sang raja sedang mencari Para Petarung Cahaya yang diramalkan.<P>\nK-Kristal itu! Kamu harus menemui sang raja sekarang juga!
+MSG_EKKEN_02	Selamat datang, petualang. Saya telah diberi tahu bahwa kalian membawa kristal. Apakah itu benar?
+MSG_EKKEN_03	Seperti yang ramalan Lukahn katakan: "Saat kegelapan menutupi dunia, empat Petarung Cahaya akan datang."
+MSG_EKKEN_04	Yang mulia, kami tidak yakin bahwa mereka adalah Petarung yang dibicarakan oleh ramalan.
+MSG_EKKEN_05	Tapi tetap mereka yang datang kesini membawa kristalnya. Saya tidak bisa menganggap ini hanya sebagai suatu kebetulan.<P>\nPara pembawa kristal, ada sebuah tugas yang aku ingin minta bantuan kalian.<P>\nApakah kalian mau menyelamatkan anakku, Sarah?
+MSG_EKKEN_06	Garland, ksatria yang dulunya melayani Yang Mulia, telah menculik Putri Sarah.<P>\nSaya meminta bantuan kalian atas nama Yang Mulia, Sang Raja Cornelia.<P>\nGarland saat ini berada di Kuil Kekacauan, yang berada di utara (atas kiri cornelia).<P>\nTentu saja, kami pernah mencoba untuk menyelamatkan sang putri...<P>\nAkan tetapi Garland adalah ksatria terbaik di Kerajaan. Kami tidak memiliki seorangpun yang mampu menandinginya.
+MSG_EKKEN_07	Saya telah mendengar bahwa kalian ingin melakukan perjalanan ke daerah utara.<P>\nJembatan di daerah utara telah hancur beberapa waktu yang lalu, membuat perjalanan menjadi tidak mungkin.<P>\nJika kalian mampu menyelamatkan Sarah, Saya akan membangun kembali jembatan sebagai tanda terima kasihku.<P>\nPergilah sekarang, Para Petarung Cahaya, dan janganlah kalian mengecewakanku!
+MSG_HELPSERA_04	Terima kasih karena telah mengembalikan putriku ke sisiku.<P>\nTidak ada lagi keraguan bahwa kalian adalah Para Petarung Cahaya dari ramalan Lukahn!<P>\nKalian harus mendengar keseluruhan dari ramalannya. Ahem. Saya mulai....<P>\n"Saat kegelapan menutupi dunia, empat Petarung Cahaya akan datang.<P>\n"Jika mereka tidak dapat mengumpulkan pecahan-pecahan cahaya, kegelapan akan menelan semuanya.<P>\n"Keempat kristal tidak akan bersinar kembali..."<P>\nSekarang, saya mendengar ada kristal yang berada di daerah utara Cornelia.<P>\nMengembalikan cahaya kepada kristal-kristal adalah satu-satunya harapan kita untuk mengusir monster yang merusak dan ada di dunia!
+MSG_HELPSERA_05	Saya akan membangun ulang jembatan di utara, seperti yang saya janjikan.<P>\nSaya berdoa agar kalian sukses dalam mengembalikan cahaya kepada empat kristal dan kepada dunia.
+MSG_LUTE_01	Tunggu sebentar!
+MSG_LUTE_02	Lute ini dipercayakan kepada para Putri Cornelia selama beberapa generasi.<P>\nSaat dia menculik saya, Garland mengambil lute ini.<P>\nSaya ingin kamu memilikinya. Ini akan membantu kamu dalam perjalananmu.
+MSG_LUTE_03	Kamu mendapatkan lute.
+MSG_CHS_01	Kee! Kee!
+MSG_CHS_02	Kekuatan yang empat iblis ambil dari kristal-kristal, diberikan kepada sang Kristal Hitam.<P>\nHal yang mengganggu keindahan cahaya dari keempat kristal adalah yang kita cari selama ini.<P>\nAkar dari seluruh kejahatan berada di depan mata...
+MSG_CHS_03	Kristal Hitam bersinar mengancam. Udara yang ada di ruangan sepertinya sedikit... terganggu.
+MSG_CHS_04	Pintu ini terkunci dengan mystic key.
+MSG_CHS_06	Cahaya itu...cahaya dari keempat yang selama ini kami cari-cari!<P>\nCahaya itu akan membuka portal waktu!<P>\nPortal itu akan membawa kalian menuju dua ribu tahun yang lalu menuju awal dari perputaran waktu yang tak berujung.
+MSG_CHS_08	Sinarilah cahaya dari keempat Kristal kepada Kristal Hitam di tengah ruangan!<P>\nDengan melakukannya, akan membuka portal waktu menuju kuil ini di waktu dua ribu tahun yang lalu.
+MSG_CHS_10	Kami adalah Orang-orang Langit.<P>\nKami datang ke kuil ini untuk mencari sumber dari kehancuran dunia.<P>\nItu terjadi empat ratus tahun yang lalu...
+MSG_CHS_12	Kutukan dari para Iblis mengubah kami menjadi seperti ini dan menghalangi kami untuk berbicara.<P>\nCahaya dari keempat Kristal telah membuat kami dapat berbicara kembali!
+MSG_CHS_14	Rumah harta karun telah diikat dengan mystic key.
+MSG_FUSION_01	Kalian fokuskan cahaya dari keempat Kristal-api, bumi, air, dan angin-kepada Kristal Hitam.<P>\nAliran waktu melonjak dan ruangan mulai membengkok! Telah terjadi perpindahan!<P>\nHanya satu langkah lagi kedepan, dan kalian akan berjalan menembus waktu menuju dua ribu tahun yang lalu!
+MSG_HELPSERA_01	Sang Raja tidak akan memiliki pilihan selain menukar kerajaannya dengan nyawa anaknya. Cornelia akan jadi milikku!
+MSG_HELPSERA_02	Siapa disana!?<P>\nHmph. Anak buah sang raja (sebenarnya translate aslinya itu anjing piaraan raja). Apakah kalian tahu siapa sebenarnya yang kalian coba hadapi?<P>\nKalian pikir kalian memiliki kekuatan untuk berhadapan dengan SAYA? (Bjir formal banget) Baiklah... saya, Garland, akan mengalahkan kalian semua!!!
+MSG_HELPSERA_03	Kalian...kalian datang untu menyelamatkanku?<P>\nSaya tidak tahu lagi bagaimana caranya berterimakasih... Saya Sarah, Putri dari Cornelia<P>\nItu adalah untuk pertama kalinya ada yang dapat mengalahkan Garland.<P>\nKalian harus memperbolehkan saya untuk menunjukkan rasa terima kasih saya. Temani saya menuju Kastil Cornelia.
+MSG_LAST_01	Apakah kalian ingat dengaku? saya dulu dikenal sebagai ksatria dari Cornelia.
+MSG_LAST_02	Dua ribu tahun dari sekarang... Kalian membunuhku. Nama saya Garland.
+MSG_LAST_03	Oh, berarti memang benar kalian mengalahkanku.<P>\nAkan tetapi keempat kekuatan besar menyelamatkanku dengan cara mengirimku kembali!
+MSG_LAST_04	Setibanya disini, saya mengirim keempat Iblis menuju ke masa depan...
+MSG_LAST_05	...dimana mereka akan sekali lagi menggunakan kekuatan dari keempat kekuatan besar untuk mengirim saya ke masa lalu!
+MSG_LAST_06	Dalam dua ribu tahun, saya tidak akan mengingat hal ini lagi.
+MSG_LAST_07	Tapi saya akan dilahirkan kembali lagi disini.<P>\nMeskipun kalian mati lagi dan lagi, saya akan tetap kembali!<P>\nTerlahir kembali dalam perputaran abadi yang telah saya ciptakan!
+MSG_BRIDGE_01	Perintah dari Yang Mulia. Kami harus memenuhi tugas kami untuk menjadi bagian dari ramalan Lukahn!
+MSG_BRIDGE_02	Apakah hubungan antara jembatan ini dengan ramalan?
+MSG_BRIDGE_03	Keempat Petarung Cahaya ada disini... Mereka disini di Cornelia!
+MSG_PRL_01	Dan dimulailah perjalanan mereka.\n\nSebagai 4 Petarung Cahaya, mereka merasa kewalahan dengan takdir tugas berat yang diberikan kepada mereka.\n\nMereka bahkan tidak menyadari betapa besar arti dari keempat kristal yang mereka pegang itu...\n\nKristal kristal yang pada masanya, dahulu kala, menyimpan suatu cahaya yang bersinar begitu megahnya.\n\nKini saatnya untuk perjalanan mereka.\n\nSaatnya untuk menyingkap kabut kegelapan dan mengembalikan cahaya ke dunia ini...
+MSG_SHIP_01	Kalian pasti memiliki keberanian yang luar biasa untuk berani menghadapi pirate hebat Bikke! Bunuh mereka semua, anak-anakku!
+MSG_SHIP_02	Aye-aye, Kapten! Kami akan membuat tulang mereka remuk!
+MSG_SHIP_03	Aku minta maaf yang sangat dalam, tuan muda. Aku tidak akan membuat kekacauan lagi, aku berjanji.<P>\nAku mau kalian untuk mengambil kapalku untuk masalah yang telah kalian hadapi barusan. Bisakah kalian memaafkan pirate tua ini?
+MSG_SHIP_04	Kamu mendapatkan kapal.
+MSG_PBK_01	Tolong selamatkan kami!
+MSG_PBK_02	Ada banyak sekali monster di Laut Aldean. Sebaiknya kalian berhati-hati!
+MSG_PBK_03	Para pirates sialan itu! Mereka membuat kekacauan dengan menjarah dan merusak dengan pikiran bahwa mereka memiliki tempat ini!
+MSG_PBK_04	Aku tidak berpikir ada pelabuhan di utara. Kapal hanya bisa berlabuh di pelabuhan.
+MSG_PBK_05	Aku telah merubah hatiku.<P>\nAku merencanakan untuk berhenti menjadi pirate dan menjadi pekerja keras di kota.<P>\nKalian percaya padaku... kan?
+MSG_PBK_06	Karena jasa kalian, kami tidak perlu lagi takut terhadap Pirate!<P>\nTerima kasih banyak!
+MSG_PBK_07	Kabarnya para elf hidup di seberang lautan!<P>\nAkan tetapi sang pangeran elf telah tertidur dan tidak lagi bangun...
+MSG_PBK_08	Aku melarikan diri dari Melmond, kota di daerah barat jauh.<P>\nMerupakan pemandangan yang sangat mengerikan... Bumi membusuk dan monster menyerang di malam hari.<P>\nApakah kalian bisa membantu?
+MSG_PBK_09	Apakah yang sebenarnya ingin kalian lakukan disini? Kalian tidak berencana untuk membuat masalah dengan Bikke Bikkeneer, kan?
+MSG_ELF_CAS_01	Kutukan Astos telah membuat pangeran kami tertidur dimana dia tidak dapat kembali bangun.<P>\nKami mohon, maukah kalian membantu menyembuhkan pangeran kami yang tertidur?
+MSG_ELF_CAS_02	Hewan jahat tinggal di gua di daerah barat.<P>\nPembusukan bumi adalah ulahnya, saya yakin.
+MSG_ELF_CAS_04	Kami elf adalah penjaga dari mystic key. Apabila Para Petarung Cahaya datang, kami mempercayakannya kepada mereka.
+MSG_ELF_CAS_05	Saya mendengar rumor tentang seorang penyihir yang mampu meracik potion apa saja yang bisa kamu bayangkan.<P>\nHmmm... Kalau tidak salah namanya adalah Matoya.
+MSG_ELF_CAS_06	Kamu punya jolt tonic? Itu seharusnya bisa membangunkan Sang Pangeran!
+MSG_ELF_CAS_07	Sang Raja dark elf, Asots, mencuri benda dari kastil dan menaruh kutukan kepada pangeran kami.<P>\nLalu Astos membawa pergi harta karun dari istana!
+MSG_ELF_CAS_08	Sang pangeran telah bangkit! Terima kasih!
+MSG_ELF_CAS_09	Para kurcaci tinggal di gua di daerah pinggir barat dari Laut Aldean.<P>\nMereka adalah orang-orang yang ramah!
+MSG_ELF_CAS_10	Rumah harta karun dikunci dengan mystic key.
+MSG_ELF_CAS_11	Sang Pangeran telah tertidur dibawah kutukan Astos selama lima tahun hingga saat ini.<P>\nPasti ada semacam obat yang dapat membangunkan tidurnya... Tapi dimana?
+MSG_ELF_CAS_12	Terima kasih atas bantuan kalian, Sang Pangeran akhirnya bangkit dari tidurnya. Aku bersyukur atas kehadiran kalian.<P>\nKalian telah membawa kedamaian kembali ke Elfheim.
+MSG_ELF_CAS_13	Zzz...
+MSG_ELF_CAS_14	Saya terbangun dan kembali kuat-semuanya berkat bantuan kalian. Terima kasih Para Petarung Cahaya!
+MSG_AWAKEELF_01	Jolt tonic ini...<P>\n...mungkin bisa membantu mematahkan kutukan dan membangunkan Sang Pangeran!<P>\nSaya akan segera mencobanya!
+MSG_AWAKEELF_02	Yang Mulia? Yang Mulia!
+MSG_AWAKEELF_03	Saya mengalami... Mimpi buruk yang luar biasa mengerikan... Apakah saya masih...bermimpi?
+MSG_AWAKEELF_04	Kalian...Kalian adalah petarung Legendaris Sesuatu mengatakan kepadaku kalau saya tidak lagi bermimpi<P>\nSaya akan mengikuti legenda seperti yang diceritakan kepadaku dan leluhurku.<P>\nWaktunya untukku memberikan kunci mistis kepada pemiliknya yang pantas telah tiba pada akhirnya.
+MSG_AWAKEELF_05	Kamu mendapatkan mystic key.
+MSG_ELF_CTY_01	Saya tidak tahu lagi apa yang harus kami lakukan... Kami mohon tolonglah pangeran kami!
+MSG_ELF_CTY_02	Sang pangeran telah terbangun! Terima kasih!
+MSG_ELF_CTY_03	Jika sang pangeran tidak terbangun, maka tidak akan ada raja elf.<P>\nDan kami akan berada dibawah kelas kasihan dari kekuatan jahat dark elf.
+MSG_ELF_CTY_04	Legenda mengatakan tentang kapal yang bisa berlayar di langit, Kapal Udara, terkubur di suatu tempat.
+MSG_ELF_CTY_05	Tidak ada yang tahu kemana perginya Astos, raja dari kaum dark elf.
+MSG_ELF_CTY_07	Di perjalanan yang pernah saya tempuh ke arah barat, saya berkelana hingga sampai di sebuah kastil kuno.<P>\nTidak ada satu jiwa pun yang bisa ditemukan didalamnya-dan keseluruhan tempatnya membuat saya merinding-jadi saya langsung keluar secepat yang saya bisa.
+MSG_ELF_CTY_08	Kalian telah mengalahkan Astos dan membawa kedamaian ke Elfheim!
+MSG_ELF_CTY_09	Pangeran kami seharusnya menjadi Raja elf, tapi apa yang akan terjadi sekarang?
+MSG_ELF_CTY_11	Senjata dan baju zirah yang terbuat dari mythirl sangatlah kuat dan tangguh. Kalian harus mencobanya. Kalian akan sangat terkejut.
+MSG_ELF_CTY_12	Saya adalah seorang sage. Saat waktunya tepat, masa depan akan diperlihatkan kepada saya.<P>\nSaya akan menunggu dengan sabar hingga saat itu tiba.
+MSG_ELF_CTY_13	Dengan kekuatan levistone, layar besar akan bangkit dan terbang menuju angkasa melalui lautan pasir dibawah bulan sabit!
+MSG_ELF_CTY_15	Didalam kegelapan malam dibawah bulan sabit, di utara di luar gunung yang membara levistone tertidur.<P>\nSesuatu menunggu kalian disana...
+MSG_ELF_CTY_16	Disini Link bersemayam.
+MSG_ELF_CTY_17	Kamu melihat batu nisan.
+MSG_WST_CAS_01	Saya telah ditipu oleh Astos, Raja dari bangsa dark elf, dan sekarang kastil saya telah hancur menjadi reruntuhan.<P>\nJika saja saya dapat mengambil kembali crown dari Marsh Cave, saya pasti dapat membangun kembali kastil saya.<P>\nMaukah kaliajn membawa kembali crown saya?
+MSG_WST_CAS_02	Kee! Kee!
+MSG_WST_CAS_03	Pintu ini terkunci dengan mystic key.
+MSG_ASTOS_01	Muwahaha!<P>\nKalian manusia bodoh telah termakan jebakan saya!<P>\nSAYA ADALAH Astos, Raja dari kaum dark elf!
+MSG_ASTOS_02	Dengan gabungan kekuatan dari crown yang kalian pegang dan crystal eye yang saat ini saya miliki...<P>\nSaya akan menjadi raja elf yang sebenarnya!
+MSG_ASTOS_03	Percuma jika kalian melawan saya! Saya dapat mengambil apa yang seharusnya milik saya dengan kekuatan!
+MSG_ASTOS_04	Kamu mendapatkan crystal eye.
+MSG_PND_01	Kee! Kee!
+MSG_PND_02	Pintu ini terkunci dengan mystic key.
+MSG_GET_CROWN_01	Kamu mendapatkan crown.
+MSG_AWAKEPOT_01	Oh, apa ini? Crystal eye ku? Berikan kepadaku!<P>\nJangan khawatir, aku memiliki sesuatu untukmu sebagai kembalian. Ambil potion ini. Itu adalah potion paling luar biasa dari semua koleksiku!
+MSG_AWAKEPOT_02	Ahh! Aku bisa melihat! Aku bisa melihat lagi!
+MSG_AWAKEPOT_03	Kamu mendapatkan jolt tonic.
+MSG_MATOYA_01	*thump* Ouch!
+MSG_MATOYA_02	Mataku... mataku!
+MSG_MATOYA_03	Aku tidak bisa melihat apapun tanpa crystal eye ku!
+MSG_MATOYA_04	Siapakah yang mencurinya dariku?
+MSG_MAT_02	Kamu masih disini? Aku tidak butuh kamu lagi, pergi sana!<P>\nHmph! Kau bahkan tidak semenarik yang aku pikirkan...
+MSG_MAT_03	Kata lurus, terbalik, kemanapun kau melihat! mantra aneh abrakadabra!<P>\nEno Ldna Lecnac. Swish-swish-aroo!
+MSG_MAT_04	Kata lurus, terbalik, kemanapun kau melihat! mantra aneh abrakadabra!<P>\nPam Dloh Dna Sserp. Swish-swish-aroo!
+MSG_DWF_CAV_01	Seandainya saja aku bisa mendapatkan logam legendaris Adamantite! Aku akan dapat membuat pedang sihir yang luar biasa...
+MSG_DWF_CAV_02	Aku yakin kamu akan mampu menggunakan Excalibur dengan baik dan untuk tujuan yang baik.
+MSG_DWF_CAV_03	Dengan menggunakan Crystal Eye, bahkan orang yang buta sekalipun akan mampu melihat.<P>\nDari yang aku dengar dark elf Astos mengambil Crystal Eye milik Matoya.
+MSG_DWF_CAV_04	Dunia mulai membusuk. Semuanya dimulai di daerah barat, dan saat ini menyebar kemana-mana...
+MSG_DWF_CAV_05	Dunia telah kembali ke bentuknya yang semula! Aku berterima kasih kepada kalian, Para Petarung Cahaya!
+MSG_DWF_CAV_06	Sudahkah kamu bertemu dengan pandai besi kami, Smyth? Dia berada di tempat pandai besi tentunya.
+MSG_DWF_CAV_07	Suara itu? Aye, itu Nerrick. Dia sedang menghancurkan batu di belakang gua.
+MSG_DWF_CAV_08	Nerrick itu, adalah seorang dwarf yang hebat seseorang yang bisa kamu andalkan dan kamu contoh.
+MSG_DWF_CAV_09	Lali-ho!
+MSG_DWF_CAV_10	Kalau berbicara tentang pertahanan, sebuah gelang yang bagus bisa dibandingkan kekuatannya dengan baju baja. Kamu harus mencobanya sekali-sekali.
+MSG_DWF_CAV_12	Sudahkah kamu melihat terowongannya? Aku beri tahu ya, Nerrick itu adalah seorang dwarf penyendiri!
+MSG_DWF_CAV_13	Aku mencari beberapa levistone.<P>\nItu seharusnya menjadi material yang bisa melayang di udara!
+MSG_DWF_CAV_14	Mungkin ada beberapa kantong nitro powder di rumah harta karun kastil sebelum merkea menyegelnya.
+MSG_DWF_CAV_16	AAHH!! Ada batu besar di jalanku!<P>\nPadahal aku sedekat ini dalam membuka terowonganku!<P>\nSeandainya aku memiliki nitro powder, aku bisa menghancurkan batu itu dalam sekejap...
+MSG_DWF_CAV_17	Tunggu dulu! Itu hanyalah pajangan! Kalian tidak bisa bertarung dengannya!
+MSG_DWF_CAV_18	Pintu ini terkunci dengan mystic key.
+MSG_CANAL_01	Nitro powder!<P>\nKekuatan dari bubuk ini akan membuat terowongan itu terbuka dalam sekejap!<P>\nAku berhutang padamu, bocah!
+MSG_CANAL_02	Sudah terpasang!
+MSG_CANAL_03	Sekarang kita bisa meledakkan batu ini agar pecah berkeping-keping!
+MSG_CANAL_04	Kenapa kamu diam saja disitu daritadi?<P>\nBubuk itu sebentar lagi akan meledak! Kecuali kamu berencana untuk meledak juga, sebaiknya kamu segera keluar selama kamu masih bisa!
+MSG_CANAL_05	Aku tidak sabar untuk melihat apa yang ada di sana di sekitar terowongan itu!
+MSG_GET_EXCALIBER_01	Apakah ini... Adamantite!?
+MSG_GET_EXCALIBAR_02	OK! Aku akan gunakan ini untuk membuatkanmu pedang terbaik yang pernah kamu pegang!
+MSG_GET_EXCALIBAR_03	Selesai! Di sepanjang hidupku, aku belum pernah menempa pedang yang lebih baik dibanding ini!
+MSG_GET_EXCALIBAR_04	Silakan! Ambillah dia. Dia milikmu!
+MSG_GET_EXCALIBAR_05	Kamu mendapatkan Excalibur.
+MSG_LEARN_01	Tunggu sebentar. Biarkan saya lihat prasasti itu...
+MSG_LEARN_02	Ini... ini adalah Rosetta Stone!
+MSG_LEARN_03	Ini membuat bahasa Lufenian bisa ditafsirkan!
+MSG_LEARN_04	Hmm... Ya, tentu saja! JADI itu adalah itu! Semua menjadi masuk akal!
+MSG_LEARN_05	Baiklah, sebagai rasa terima kasih saya akan mengajarkanmu bahasa Lufenia.
+MSG_LEARN_06	Nah! Sekarang kalian bisa berbicara bahasa Lufenia, juga!
+MSG_MMD_CTY_01	Tanah semakin membusuk, dan semua ini adalah perbuatan vampir yang tinggal di Gua Bumi.<P>\nKota kami saat ini dalam keadaan membusuk karena dia menghalangi aliran dari kekuatan bumi.<P>\nAkankah kalian menghentikan dia untuk kami?
+MSG_MMD_CTY_02	Dahulu kala, Melmond adalah kota yang sangat indah, diberkati dengan kekayaan bumi.
+MSG_MMD_CTY_03	Sang vampir menyerang, menghancurkan gereja kami dan membiarkan kota kami dalam keadaan berantakan.<P>\nTidak adakah yang bisa kami lakukan untuk menghentikan kehancuran bumi?
+MSG_MMD_CTY_04	Kalian bukan Petarung Cahaya, kan?
+MSG_MMD_CTY_05	Kembalikanlah kristal kepada kebaikan...
+MSG_MMD_CTY_06	Sang Vampir telah tiada, akan tetapi bumi masih tetap membusuk. Apa yang sebenarnya terjadi?
+MSG_MMD_CTY_07	Gua Bumi berada di selatan dari Melmond, berada di semenanjung yang disebut sebagai Ekor Iblis.<P>\nDulunya semakin kamu mendekatinya semakin subur tanahnya. Sekarang... Sekarang menjadi tandus.
+MSG_MMD_CTY_08	Kristal Bumi harus bersinar kembali!
+MSG_MMD_CTY_09	Para raksasa yang tinggal di dalam gua memakan batu.<P>\nDia akan memakan berbagai macam batu, tapi aku dengar dia lebih menyukai batu permata. Dia tidak akan bisa berhenti memakannya!
+MSG_MMD_CTY_10	Tidak ada yang saya, si jenius Dr. Unne, tidak diketahui!<P>\nApa!? Kalian tidak pernah mendengar nama saya? Tak terbayangkan!
+MSG_MMD_CTY_12	Dahulu kala, peradaban yang makmur berkembang di daerah utara.<P>\nSekarang telah menjadi reruntuhan.
+MSG_MMD_CTY_14	Ya, kalian terlihat lebih baik dibanding sebelumnya!
+MSG_MMD_CTY_15	Saya dengar, para leluhur memiliki sesuatu dengan kekuatan untuk membuat kapal melayang di angkasa.
+MSG_MMD_CTY_16	Sebuah kapal udara! Jadi memang benar ADA!
+MSG_MMD_CTY_17	Siapakah namaku.<P>\nAku telah berjalan jauh dari Duergar untuk menemukan sumber dari bumi yang membusuk.
+MSG_MMD_CTY_18	Para Petarung Cahaya... Ini tidak akan terjadi tanpa bantuan kalian! Tanah yang hijau dan udara segar telah kembali lagi!
+MSG_MMD_CTY_19	Di sebuah gua di ujung selatan dari benua ini tinggal seseorang bernama Sadda. Dia adalah orang bijak yang mengetahui banyak hal.
+MSG_MMD_CTY_20	Aku hanyalah seorang petani.
+MSG_MMD_CTY_21	Sang Vampir telah tiada, akan tetapi bumi masih tetap membusuk.<P>\nMungkinkah hal lain yang menyebabkan ini terjadi?
+MSG_MMD_CTY_22	Mampirlah di toko ayahku, ya?
+MSG_MMD_CTY_23	Jika Kristal Bumi mendapatkan kembali cahayanya, kehidupan akan kembali ke bumi. Bukit-bukit dan lembah-lembah akan kembali menjadi hijau.
+MSG_MMD_CTY_24	Para Petarung Cahaya... Kepada kalian kami berhutang rasa terima kasih. Bumi telah kembali menjadi normal!
+MSG_MMD_CTY_25	Kamu melihat batu nisan.
+MSG_MMD_CTY_26	Kembalikanlah kristal kepada kebaikan...
+MSG_MAP01_01	Kamu mendapatkan Star Ruby.
+MSG_LICH_01	Siapa yang berbicara kepadaku?
+MSG_LICH_02	Saya adalah "dia" yang memakan kekuatan bumi / tanah.
+MSG_LICH_03	Saya tidak akan terganggu hanya oleh manusia biasa. Saya adalah Lich... Iblis Bumi!
+MSG_VAMPIRE_01	Semua hal di bumi ini ditakdirkan untuk berakhir dengan kematian...<P>\nSegelnya tidak boleh dirusak, agar akhirnya bumi membusuk.
+MSG_VAMPIRE_02	Kamu tidak dapat mengubah takdir.<P>\nManusia biasa tidak dapat membunuhku yang abadi!
+MSG_ERH_CAV_01	Kee! Kee!
+MSG_ERH_CAV_02	Sebuah lempengan batu diletakkan di lantai. Hawa kejahatan tampaknya berasal dari dalam.
+MSG_ERH_CAV_03	Ini adalah Altar Bumi, dimana kekuatan bumi mengalir.
+MSG_GIANT_RUBYEAT_01	Kalian memiliki star ruby!?<P>\nBerikan kepada saya star ruby dan saya akan memperbolehkan kalian lewat!
+MSG_GIANT_RUBYEAT_02	*crunch* *munch*<P>\nMmm! Tidak ada yang lebih enak daripada rubi!
+MSG_GIA_CAV_01	Kalian tidak boleh lewat!
+MSG_SAG_CAV_01	Kembalikanlah kristal kepada kebaikan...
+MSG_GET_STICK_01	Jadi kalian adalah orang-orang yang telah mengalahkan sang vampire, ya?<P>\nTapi dia hanyalah sang pelayan... Iblis sesungguhnya yang merusak Kristal Bumi masih berada jauh di dalam gua.<P>\nIni. Bawalah tongkat ini bersamamu dan gunakanlah di belakang kamar sang Vampir!
+MSG_GET_STICK_02	Kamu mendapatkan earth rod.
+MSG_GET_CANOE_01	Selamat, Para Petarung Cahaya. Kalian telah mengalahkan Iblis Bumi dan memulihkan cahaya kristal.<P>\nSayangnya, hal ini telah menarik perhatian Iblis Api yang sudah lama tidak terusik selama lebih dari dua ratus tahun.<P>\nAmbilah canoe ini, dan hadapilah sang Iblis di Mount Gulg!
+MSG_GET_CANOE_02	Kamu mendapatkan canoe.
+MSG_CLK_CTY_01	Suami saya selalu berjalan-jalan, dan saat dia pulang ke rumah untuk sebentar saja, dia tidur sepanjang hari!<P>\nSaya pikir dia harus menentukan prioritasnya.
+MSG_CLK_CTY_02	Zzz...
+MSG_CLK_CTY_03	Saya telah mencari levistone selama sepuluh tahun...<P>\nGua di daerah utara (atas volcano/gunung merapi) terlihat menjanjikan, tapi saya tidak bisa pergi...<P>\nIstri saya tidak akan berhenti mengomel.
+MSG_CLK_CTY_04	Kami adalah dua belas sage, dituntun menuju ke tanah ini oleh bintang-bintang dan ramalan.
+MSG_CLK_CTY_05	Empat Kristal Hebat ada di dunia ini..<P>\nCahaya yang tadinya bersinar dari dalamnya sekarang telah menghilang... Keempat Iblis Kekacauan menghalangi kekuatan dari keempat kristal, dan mengklaimnya sebagai milik mereka.
+MSG_CLK_CTY_06	Keempat kekuatan berkumpul di Chaos Shrine, yang terletak di tengah-tengah keempat altar.<P>\nDengan kekuatan yang akhirnya dapat mengalir dengan bebas, waktunya untuk pergi ke Chaos Shrine dan menumpas akar kejahatan telah tiba!
+MSG_CLK_CTY_07	Api, Bumi, Air, dan Angin... Ini adalah keempat kekuatan yang menciptakan dunia kita.
+MSG_CLK_CTY_08	Keempat Kristal akhirnya bersinar kembali!<P>\nGabungan kekuatan dari keempat kristal adalah satu-satunya cara untuk menembus melalui dinding waktu.<P>\nSumber kejahatan dari kehancuran ini ada dibalik dinding itu, dua ribu tahun yang lalu!
+MSG_CLK_CTY_09	Sumber dari keempat kekuatan adalah altar-altar yang terpencar di seluruh dunia.<P>\nKalahkanlah Iblis yang bersarang disana dan angkatlah kristal yang kalian bawa ke altar.<P>\nKristal-kristal itu akan mendapatkan kembali cahayanya.
+MSG_CLK_CTY_10	Kalian tidak akan memiliki ingatan tentang hal ini, tapi sebelum kalian berjalan ke tanah ini, waktu berjalan dengan sebagaimana mestinya untuk kalian.<P>\nAkan tetapi aliran waktu itu telah menjadi pintu pindah yang memindahkan kalian kesini, di waktu yang ini.
+MSG_CLK_CTY_11	Keempat Iblis berencana untuk menguasai dunia di masa lalu dan di masa sekarang.<P>\nIblis Angin muncul empat ratus tahun yang lalu, diikuti oleh Iblis Air dua ratus tahun setelahnya. Bersama-sama mereka membawa kehancuran kepada peradaban di daerah utara.
+MSG_CLK_CTY_12	Ikatan waktu telah menjadi perputaran yang takkan berakhir...<P>\nKalian harus berjalan menembus waktu menuju pusat dari ikatan yang membuat siklus kekacauan ini-dan menghancurkannya!
+MSG_CLK_CTY_13	Iblis Bumi meracuni tanah di daerah ini...
+MSG_CLK_CTY_14	Rangkaian kehancuran yang dimulai empat ratus tahun yang lalu...<P>\nHal tersebut dipicu oleh kejadian yang terjadi hanya beberapa hari di masa lalu.<P>\nAkan tetapi, siapapun yang memulai kejahatan ini sekarang telah melarikan diri menuju dua ribu tahun di masa yang lalu.
+MSG_CLK_CTY_15	Saat Iblis Api dikalahkan, semua akan berubah menjadi api...
+MSG_CLK_CTY_16	Aku melihat waktu berputar...<P>\nApapun yang kembali ke dua ribu tahun yang lalu, telah membawa dunia ini menuju kehancuran.<P>\nDan sekarang, dua ribu tahun setelahnya, dia akan berjalan menuju ke masa lalu lagi...<P>\nSiklus kehancuran yang tiada akhir...
+MSG_CLK_CTY_17	Disaat keempat Kristal bersinar kembali, kembalilah kesini.<P>\nSemuanya akan terungkap...
+MSG_CLK_CTY_18	Siklus dua-ribu-tahun yang terulang terus dan tanpa akhir... Takdir yang telah berpindah sehingga melahirkan dan melahirkan kembali kehancuran...<P>\nAkan tetapi itu hanyalah ilusi belaka... sebuah fantasi! Dan hanya Para Petarung Cahaya yang bisa mematahkan siklus itu!
+MSG_CLK_CTY_19	Bawalah kembali cahaya dari keempat Kristal kepada kami! Para Petarung Cahaya, hanya kalian yang bisa melakukannya!
+MSG_CLK_CTY_20	Kekuatan yang besar harus diarahkan kepada yang tepat.
+MSG_CLK_CTY_21	Api dari Mount Gulg telah naik didaerah barat dari kota ini. Iblis Api telah lama tertidur selama hidupnya, tetapi dia telah terbangun dua ratus tahun sebelum waktunya.<P>\nPadamkanlah api yang ada padanya sebelum dunia terbakar hingga habis!
+MSG_CLK_CTY_22	Empat ratus tahun yang lalu angin... Dua ratus tahun lalu Air... Lalu datang bumi dan api...<P>\nKeempat kekuatan yang menciptakan dunia...
+MSG_CLK_CTY_23	Saya adalah Lukahn.<P>\nSaya melihat... Siklus kehancuran... Ada cahaya redup... Yang dituntun oleh takdir kita... Yang akan menjadi tumpuan dimana masa depan kita semua berputar
+MSG_CLK_CTY_24	Kamu melihat batu nisan.
+MSG_GRG_MNT_01	Ini adalah Altar Api, dimana kekuatan Api mengalir.
+MSG_MARILITH_01	Jadi kalian adalah orang-orang yang mengalahkan Iblis Bumi dan membangkitkan Marilith dari tidurnya...
+MSG_MARILITH_02	Jadi kalian adalah orang-orang yang mengalahkan Iblis Bumi dan Air dan membangkitkan Marilith dari tidurnya...
+MSG_MARILITH_03	Jadi kalian adalah orang-orang yang mengalahkan Iblis Bumi dan Angin membangkitkan Marilith dari tidurnya...
+MSG_MARILITH_04	Jadi kalian adalah orang-orang yang mengalahkan Iblis Bumi, Air, dan Angin dan membangkitkan Marilith dari tidurnya...
+MSG_MARILITH_05	Kekuatan dari api menyala adalah milikku dan hanya untukku!<P>\nMereka yang menentang saya akan terbakar dalam api neraka!
+MSG_GET_FLOAT_01	Kamu mendapatkan levistone.
+MSG_MAP1B_01	Kamu mendapatkan airship.
+MSG_GET_MOUSE_01	Kamu mendapatkan rat's tail.
+MSG_TRIAL_CAS_01	Sepertinya kalian datang membawa.<P>\nKeteguhan hati kalian tidak perlu lagi dipertanyakan, sama sekali tidak...<P>\nBaiklah, saya berikan kepada kalian kesempatan untuk mengikuti cobaan. Silahkan. Duduklah di singgasana.<P>\nKeberanian kalian akan diuji. Jika keberanian kalian sejati ada di dalam diri kalian, kalian kan menemukannya disini.
+MSG_TRIAL_CAS_02	Hanya bagi yang diizinkan yang bisa mengikuti trials.
+MSG_CLASS_CHG_01	Sudah lama sekali semenjak manusia pemberani menjejakan kaki didepan saya.<P>\nKeberanianmu tampak layak untuk menjadi perhatian.
+MSG_CLASS_CHG_02	Rat's tail yang kamu bawa adalah token keberanian dan kekuatan yang pantas...
+MSG_CLASS_CHG_03	Maka terjadilah... Saya akan menghormati kamu dengan gelar yang sesuai dengan keberanianmu.
+MSG_DRG_CAV_01	Saya adalah sang Raja Naga Bahamut.<P>\nSaya anugerahkan kehormatan kepada mereka yang memiliki kekuatan dan keberanian sejati. Kembalilah kepadaku dengan token keberanianmu.
+MSG_DRG_CAV_02	Kembalikanlah kristal kepada kebaikan...
+MSG_DRG_CAV_03	Kamu tidak takut kepadaku... Kamu memiliki keberanian di dalam dirimu, manusia.
+MSG_DRG_CAV_04	Sudahkah kamu berbicara dengan raja kami, Bahamut?<P>\nSang Rajan Naga akan menganugerahkan kehormatan kepada mereka yang berani.
+MSG_DRG_CAV_05	Sudah merupakan tradisi bagi seorang naga untuk menjelajah ke timur laut untuk menuju ke Citadel of Trials.<P>\nDi sana, ia harus menguji keberaniannya dengan cara mendapatkan token keberanian di dalamnya.
+MSG_DRG_CAV_06	Bentuk dari token keberanian akan berubah seiring dengan waktu. Jangan  biarkan bentuknya mengelabui dirimu.
+MSG_DRG_CAV_07	Pada satu waktu, di masa lalu, daerah utara dipenuhi dengan kuil yang indah dan kastil mekanis yang menjulang tinggi.<P>\nPada saat dahulu kala...
+MSG_DRG_CAV_08	Suatu hal yang sangat langka untuk para manusia mengunjungi kami disini.<P>\nJika kalian adalah pejuang yang gagah berani, kalian harus bertemu dengan Bahamut, raja kami.
+MSG_DRG_CAV_09	Para naga dari pulau Cardian tidaklah memiliki keinginan untuk membunuh tanpa alasan yang jelas.
+MSG_DRG_CAV_10	Suatu waktu, di masa lalu, ada suatu jaman dimana manusia dan naga hidup bersama.
+MSG_DRG_CAV_11	Hanyalah yang memiliki keberanian sejati yang mampu mendapatkan token keberanian.
+MSG_DRG_CAV_12	Ini adalah kamar Bahamut, sang Raja Naga. Berhati-hatilah dengan mulutmu.
+MSG_DRG_CAV_13	Sang Raja Naga melihat jauh kedalam untuk melihat keberanian sejati seseorang.
+MSG_OXYALE_01	Kalian yang menyelamatkanku dari botol itu!<P>\nMaafkan aku karena melarikan diri, tapi aku sangat ketakutan...<P>\nAku akan carikan oxyale dari dasar mata air sebagai permintaan maaf, okay?
+MSG_OXYALE_02	Udara akan berhembus dari air itu selama kamu memilikinya!
+MSG_OXYALE_03	Kamu mendapatkan oxyale.
+MSG_GAI_CTY_01	Aku yang menangkap peri itu, jadi menurutku dia menjadi milikku. Memangnya apa masalahnya?<P>\nAku menjualnya ke caravan. Memangnya kenapa?
+MSG_GAI_CTY_02	Ada seorang pelajar yang mempelajari bahasa Lufenia, tapi aku tidak ingat namanya.
+MSG_GAI_CTY_03	Seorang peri hidup di mata air kami, tapi aku sepertinya tidak melihat dia akhir-akhir ini. Aku penasaran apa yang terjadi kepadanya.
+MSG_GAI_CTY_04	Ayahku selalu mengatakan kepadaku tentang kastil di daerah barat yang merupakan tempat untuk menguji keberanian.
+MSG_GAI_CTY_05	Kabarnya air spesial yang disebut sebagai oxyale menyembur dari dasar mata air kami. Akan tetapi hanya peri yang bisa mengambilnya.
+MSG_GAI_CTY_06	Legenda mengatakan Orang-orang Langit dapat meluncur terbang menembus langit dan membangun kastil di awan.
+MSG_GAI_CTY_07	Ada sebuah menara di Padang Pasir Yahnikurm yang tidak bisa dimasuki.<P>\nBeberapa orang berpikir kalau itu hanyalah khayalan belaka, karenanya menara itu disebut sebagai Menara Khayalan.<P>\nTidak ada yang bisa memastikan, sayangnya.
+MSG_GAI_CTY_08	Sapu itu selalu melarikan diri dari tugasnya. Aku tidak tahu lagi apa yang harus aku lakukan dengannya!
+MSG_GAI_CTY_09	Sibuk, sibuk, sibuk...Swish-swish-aree!
+MSG_GAI_CTY_10	Sudahkah kalian mengunjungi Sayap para Elang? Aku tidak mengerti satu kata pun yang mereka ucapkan disana.
+MSG_GAI_CTY_11	Apa!? Kalian mengerti bahasa yang mereka ucapkan di Sayap para Elang?
+MSG_GAI_CTY_12	Ini adalah Gaia. Orang asing biasanya menyebut kota kami sebagai Mata Para Elang.<P>\nSelatan dari sini adalah kota kuno yang dikenal sebagai Sayap para Elang.
+MSG_GAI_CTY_13	Terimakasih karena telah menyelamatkanku! Sudahkah oxyale berguna untuk kalian?<P>\nItu tidak akan pernah kehabisan udara, jadi kalian bisa menggunakannya untuk berada di dalam air selama yang kalian mau!
+MSG_GAI_CTY_14	AKU TIDAK percaya ini! Kalian orang asing ya kan!? Bagaimana bisa kalian sampai setinggi ini di pegunungan?<P>\nApakah kalian bisa terbang atau apapun? naw, itu mustahil ya kan?
+MSG_GAI_CTY_15	Aku melihat sebuah cahaya terbang ke arah barat di langit malam hari! AKU TAHU AKU MELIHATNYA!
+MSG_SUBMARINE_01	Kalian... kalian memiliki oxyale.
+MSG_SUBMARINE_02	Kalian adalah yang kami tunggu selama ini.
+MSG_SUBMARINE_03	Tolong selamatkan para putri duyung!
+MSG_ORK_CTY_01	Pernahkah kalian mendengar tentang sesuatu yang disebut oxyale?
+MSG_ORK_CTY_02	Kabarnya kuil itu tenggelam kedalam lautan dua ratus tahun yang lalu.<P>\nSekarang kabarnya putri duyung tinggal disana-kata orang sih begitu.
+MSG_ORK_CTY_03	Kata mereka tempat ini tadinya desa yang sangat indah hingga dua ratus tahun yang lalu.
+MSG_ORK_CTY_04	Lihatlah kakiku! Tidakkah mereka indah?<P>\nAku cinta kakiku! Lihat! Lihat! Kalian lihat apa yang baru saja aku lakukan dengan kakiku?
+MSG_ORK_CTY_05	Orang Underhill dari karavan itu menjual benda-benda yang sangat aneh
+MSG_ORK_CTY_06	Dahulu kala, ras kuno yang dikenal sebagai Orang-Orang Langit menggunakan bahasa yang dikenal sebagai Lufenian.<P>\nKakakku, Unne, sering sekali membicarakan tentangnya, dia bercerita kepadaku bahwa dia hanya bisa berbicara apabila dia memiliki Rosetta Stone.
+MSG_ORK_CTY_07	Kalian memiliki Rosetta Stone!?<P>\nKalian harus membawanya kepada kakakku, Unne, cepatnya!
+MSG_ORK_CTY_08	Kuil Tenggelam (Sunken Shrine) kabarnya dipenuhi dengan kekayaan.<P>\nPerak, emas, berlian... Bahkan prasasti batu yang menjelaskan tentang bahasa dan peradaban yang hilang, tentunya jika kalian percaya dengan legenda.
+MSG_ORK_CTY_09	Koppe telah menyebarkan cerita tidak masuk akal tentang bagaimana dia melihat benda bersinar yang jatuh dari langit.
+MSG_ORK_CTY_10	Minggir! Dasar Baj- *hic* Aku sudah lama tidak menangkap ikan!<P>\nBagaimana caranya supaya aku bisa makan dan *hic* kenyang?
+MSG_ORK_CTY_11	Apakah itu BENAR-BENAR kaki milikmu?
+MSG_ORK_CTY_12	Dua ratus tahun lalu, Kuil Onrac makmur. Dipenuhi dengan kekuatan air.<P>\nSaya hanya meminta satu hal. Saya mohon, kembalikanlah kekuatan itu seperti dahulu lagi.
+MSG_ORK_CTY_13	Kekuatan mistis dari air telah dihidupkan kembali! Sekarang kerajaan kami akan sekali lagi makmur!
+MSG_ORK_CTY_14	Aku ingin menyelamatkan para putri duyung yang tinggal di bawah laut, jadi aku membuat kapal selam ini dari tong.<P>\nTapi saat aku pergi ke bawah laut, aku mulai kehabisan udara, dan akupun tidak dapat bernafas.<P>\nSangat-sangat tidak berguna. Berbahaya. Kalian sebaiknya tidak melakukannya.
+MSG_ORK_CTY_15	Kalian memilliki rupa seorang petarung di wajah kalian. Saya sendiri adalah seorang petarung, dalam perjalanan menuju ke Citadel of Trials untuk mendapatkan pengakuan dari sang Raja Naga.<P>\nSaya harus kembali dengan membawa token yang membuktikan kekuatan dan keberanian saya.
+MSG_ORK_CTY_16	Luar biasa! Manusia telah dihormati oleh sang Raja Naga!
+MSG_ORK_CTY_17	Ayahku mengendarai karavan itu. Saat ini mereka di padang pasir daerah barat.<P>\nMereka biasanya beristirahat di hutan dekat daerah utara padang pasir. Aku harap dia segera pulang ke rumah.
+MSG_ORK_CTY_18	Hai, namaku Koppe. Ya?<P>\nKalian ingin mendengarkan tentang benda bersinar yang aku lihat? Aku rasa benda itu jatuh di sekitar air terjun di utara.<P>\nTidak ada yang percaya kepadaku, tapi menurutku itu pasti makhluk yang terbuat dari mesin!
+MSG_ORK_CTY_19	Apakah kamu ingin masuk ke dalam tong?
+MSG_ORK_CTY_20	Ayo kita lihat refleksi wajahmu di air...<P>\nUgh! Wajahmu kotor! Cucilah Wajahmu!
+MSG_ORK_CTY_21	Kamu melihat batu nisan.
+MSG_ORK_CTY_22	Sebuah sumur. Sepertinya kamu bisa turun ke dalam, tapi sayangnya kamu tidak bisa. Sungguh.
+MSG_MAP04_01	Kamu mendapatkan Rosetta Stone.
+MSG_KRAKEN_01	Hmph. Kalian manusia bisa juga membuatku terkesan... Saya tidak pernah mengira bisa melihat kalian sampai disini.
+MSG_KRAKEN_02	Apakah kalian berpikir kalian bisa mengalahkan Iblis Air di sini di tempatku sendiri?<P>\nBodohnya! Kedalaman yang gelap ini akan menjadi kuburan kalian!
+MSG_SEA_DAN_01	Ini adalah Altar Air, dimana kekuatan air mengalir.
+MSG_SEA_DAN_02	Oh! Doaku telah terjawab!
+MSG_SEA_DAN_03	Jikalau cahaya dari lautan menghilang, kami akan berubah menjadi busa laut, dan menghilang selamanya...
+MSG_SEA_DAN_04	Salah satu teman kami pergi untuk melihat dunia diatas dan belum kembali hingga saat ini.<P>\nAku bertanya-tanya saat ini apa yang sedang dia lakukan? Aku berharap dia baik-baik saja...
+MSG_SEA_DAN_05	Kamu bisa bernafas di dalam air? Bagaimana caranya? BAGAIMANA CARANYA?
+MSG_SEA_DAN_06	Selamatkan lautan. Kembalikan cahaya kepada Kristal Air.
+MSG_SEA_DAN_07	Terima kasih banyak! Sekarang keindahan lautan ini yang dulu pernah aku kagumi akan kembali lagi!
+MSG_SEA_DAN_08	Jika cahaya lautan tidak dikembalikan, kami akan lenyap seperti busa di atas ombak...
+MSG_SEA_DAN_09	Apakah itu Kristal yang dibicarakan oleh legenda? Siapakah kalian ini sebenarnya?
+MSG_SEA_DAN_10	Ini adalah lantai tertinggi dari kuil.<P>\nKraken, Iblis Air, berada di lantai terendah.
+MSG_SEA_DAN_11	Mirage Tower berada di padang pasir bagian timur kan?<P>\nMmm, Aku melihat seseorang MASUK kedalam menara itu! Seingatku, aku mendengar suara denting lonceng yang indah...
+MSG_SEA_DAN_12	Selama sang Iblis Air masih hidup, cahaya dari lautan akan menjadi semakin gelap.
+MSG_SEA_DAN_13	Apakah kamu mau masuk ke dalam tong?
+MSG_GET_CHIME_01	Sebelum kalian pergi, petarung legendaris, bawalah chime ini bersama kalian.<P>\nChime ini akan membukakan jalan untuk memasuki Menara Khayalan (Mirage Tower).
+MSG_GET_CHIME_02	Kamu mendapatkan chime.
+MSG_RFE_CTY_01	Lu...pa...gamhi...dho?
+MSG_RFE_CTY_02	Kami memiliki legenda yang telah diturunkan semenjak beberapa generasi.<P>\nMenurut legenda ini, empat ratus tahun setelah kehancuran peradaban manusia di langit, Pejuang pembawa cahaya akan datang dan menyelamatkan orang-orang kami.
+MSG_RFE_CTY_03	Para Pembawa Cahaya! Berarti legendanya nyata!
+MSG_RFE_CTY_04	Kami menaruh harapan terakhir kami pada kelima pejuang yang kami kirim...<P>\nDikabarkan mereka telah menjadi korban dari kutukan iblis dan berubah menjadi kelelawar.
+MSG_RFE_CTY_05	Kastil yang melayang tinggi diatas awan dulunya adalah rumah dari para leluhur kami.<P>\nMenara Khayalan (Mirage Tower) adalah pintu masuk menuju kastil tersebut.
+MSG_RFE_CTY_06	Kami percaya ada makhluk lain yang mengendalikan keempat Iblis.<P>\nUntuk mencari lokasinya, Kami mengirim lima pejuang, akan tetapi waktu telah berjalan lama dan kami tidak mendengar kabar dari mereka.<P>\nSaya harap tidak terjadi sesuatu kepada mereka...
+MSG_RFE_CTY_07	Dunia ini terbuat dari empat kekuatan besar: api, bumi, air, dan angin.<P>\nDari keempat itu, kami memiliki hubungan terkuat dengan kekuatan angin. Tinggi di angkasa, kami membuat kastil melayang di antara lautan bintang.
+MSG_RFE_CTY_08	Empat ratus tahun yang lalu, kami berhasil membangun peradaban tertinggi.<P>\nBahkan jauh menembus langit yang telah kami capai. Akan tetapi itu hanyalah di masa lalu.
+MSG_RFE_CTY_09	Kastil terbang yang melayang di lautan bintang diatas langit.
+MSG_RFE_CTY_10	Orang-orang Langit akan menyerahkan ingatan dari satu generasi ke generasi berikutnya melalui ritual.<P>\nAkan tetapi empat ratus tahun adalah waktu yang sangat lama, dan ingatan-ingatan itu telah mulai menghilang.
+MSG_RFE_CTY_11	Apakah makhluk mesin yang para leluhur kita buat masih berfungsi?
+MSG_RFE_CTY_12	Kami adalah Orang-orang Lufenia, keturunan dari ras yang pernah hidup di antara awan, Orang-orang Langit.<P>\nKalian menggunakan kapal yang kalian sebut Kapal Udara...<P>\nItu dibuat oleh salah satu leluhur kami... Seseorang bernama Cid.
+MSG_RFE_CTY_13	Mirage Tower adalah simbol kami.
+MSG_RFE_CTY_14	Kami bertarung dalam perjuangan hidup-dan-mati melawan Tiamat, sang Iblis Angin.<P>\nAkan tetapi kekuatan kami tidaklah cukup.. Hingga hari ini sarangnya masih berada di kastil di angkasa, Benteng Terbang (Flying Fortress).
+MSG_RFE_CTY_15	Tiamat menghalangi kekuatan angin, sumber dari kekuatan Orang-orang Langit.
+MSG_RFE_CTY_16	Ayo kita lihat refleksi wajahmu di air...<P>\nUgh! Wajahmu kotor! Cucilah Wajahmu!
+MSG_GET_WARPCUBE_01	...Aku telah menunggu...<P>\n...bawalah KUBUS ini... ...TIAmat...Benteng Terbang... ...tolong...
+MSG_GET_WARPCUBE_02	*buzz* *whir*
+MSG_GET_WARPCUBE_03	Kamu mendapatkan warp cube.
+MSG_FAL_DAN_01	Kee! Kee!
+MSG_MRG_DAN_01	...T-Tuan!!... kami telah menunggu SANGAT lama...
+MSG_MRG_DAN_02	...TEMAN kami pergi untuk melakukan perjalanan...ke arah BARAT...<P>\n...dia membawa WARP cube...dan pergi untuk bertemu dengan Tuan kami...
+MSG_MRG_DAN_03	...gunakanlah WARP cube untuk berjalan...menembus LANGIT...<P>\n...itu AKAN membawamu menuju...benTENG Terbang(flying FORtress)...
+MSG_WND_DAN_01	...Menganalisa TIAmat... tidak diketahui KELEMAHANNYA...
+MSG_WND_DAN_02	...dari JENdela pengamatan ini...kamu bisa melihat...KESELURUHAN dunia...
+MSG_WND_DAN_03	Ini adalah Altar Angin, dimana kekuatan angin berhembus.
+MSG_WND_DAN_04	Kamu mendapatkan adamantite.
+MSG_LOOK_WINDOW_01	Jendela pengamatan menghadap ke dunia.<P>\nEmpat kekuatan besar api, bumi, air, dan angin terlihat seperti arus kabut yang bertemu di satu titik...<P>\n...satu titik di tengah keempat Altar. Ini pasti adalah lokasi Chaos Shrine!
+MSG_TIAMAT_01	kalian telah mengalahkan Lich dan tiba di tempat aku berada.
+MSG_TIAMAT_02	Lich, Marilith...<P>\nKalian telah mengalahkan dua iblis dan tiba di tempat aku berada.
+MSG_TIAMAT_03	Lich, Kraken...<P>\nKalian telah mengalahkan dua iblis dan tiba di tempat aku berada.
+MSG_TIAMAT_04	Lich, Marilith, Kraken...<P>\nKalian telah mengalahkan tiga iblis dan tiba di tempat aku berada.
+MSG_TIAMAT_05	Semakin banyak semakin baik... Semoga wajah dari Tiamat, sang Iblis Angin, akan menjadi hal terakhir yang kalian lihat di mata kalian!
+MSG_EPL_01	Perputaran waktu akhirnya terputus...
+MSG_EPL_02	Perjuangan tanpa akhir yang berlangsung selama dua ribu tahun telah berakhir, dan damai kembali berkumandang.
+MSG_EPL_03	Cahaya keempat Kristal memulihkan kekuatan angin, air, bumi dan api.
+MSG_EPL_04	Hanyalah trik dari takdir yang membangkitkan rantai kemurkaan Garland.
+MSG_EPL_05	Namun dengan keempat kekuatan yang dimaksudkan untuk membimbing dunia kita, tipu muslihat dari takdir juga telah melahirkan Iblis.
+MSG_EPL_06	Monster-monster berlarian bebas dan dunia terperosok dalam kegelapan...
+MSG_EPL_07	Namun semua itu hanya masa lalu.
+MSG_EPL_08	Dengan keempat kekuatan mengalir sebagaimana mereka ditakdirkan untuk mengalir, para Petarung bersiap untuk menyebrangi waktu dan kembali ke dunia yang mereka ketahui - dunia di mana Putri Sarah, Ratu Jayne, dan bahkan Garland sendiri menunggu.
+MSG_EPL_09	Kapankah hari yang menentukan ini yang membuat waktu menuju perputaran abadi?
+MSG_EPL_10	Tiada yang dapat menjawab.
+MSG_EPL_11	Sepertinya perputaran ke dalam waktu yang telah jatuh akan berjalan selama-lamanya. Namun keberanian empat pengelana muda mengubah semua itu. Mereka menggunakan kekuatan yang mengisi dunia dengan kegelapan untuk membawa cahaya kembali ke dunia.
+MSG_EPL_12	Tiada yang akan mengingat perjuangan yang harus dihadapi keempat pengelana itu. Karena dengan putusnya rantai tersebut berarti hal itu tak pernah terjadi.
+MSG_EPL_13	Namun melalui kisah fantasi yang diceritakan orang-orang, kenangan akan kebaikan mereka tetap abadi.
+MSG_EPL_14	Kisah mengenai dwarf dan elf, naga dan peradaban maju yang mendekati surga, bahkan saat mereka mulai terpuruk.
+MSG_EPL_15	Dan kini, kita yang dapat membawa mereka kembali.
+MSG_EPL_16	Dengan kenangan akan perjuangan mereka yang terkubur jauh di dalam hati, mereka dengan diam-diam mereka akan mengawasi kita.
+MSG_EPL_17	Ingatlah selalu bahwa kekuatan dunia harus digunakan sesuai dengan tujuannya - bahwa kekuatan cahaya tidak boleh dipergunakan untuk kegelapan, dan bahwa Kristal yang sebenarnya berdiam dalam hati kalian.
+MSG_EPL_18	Karena kalianlah Petarung yang melintasi waktu.
+MSG_EPL_19	Kalianlah sang pembawa cahaya... Terimakasih sudah menggunakan mod translasi by ChoiDongSubi ini >///<
+MSG_EPL_20	
+MSG_EPL_21	
+MSG_EPL_22	
+MSG_EPL_23	
+MSG_EPL_24	
+MSG_EPL_25	
+MSG_EPL_26	
+MSG_EPL_27	
+MSG_EPL_28	
+MSG_EPL_29	
+MSG_EPL_30	
+MSG_MAP0A01_01	Selamat datang! Kami menarik biaya (KINGAKU) gil untuk satu malam. Apakah anda ingin menginap?
+MSG_MAP0A01_02	Silahkan datang kembali!
+MSG_MAP0A01_03	Semoga mimpi anda menyenangkan!
+MSG_MAP0A01_04	Anda tidak memiliki gil yang cukup.
+MSG_MAP0A01_05	Bangkitlah petarung yang gugur!
+MSG_MAP0A01_06	Ini akan membutuhkan (KINGAKU) untuk menghidupkan (SITAI). Apakah anda akan membayarnya?
+MSG_MAP0A01_07	Siapakah yang akan anda bangkitkan?
+MSG_MAP0A01_08	Tidak ada yang membutuhkan jasa saya. Jangan menyerah, wahai pahlawan yang berani.
+MSG_MAP0A01_09	Anda ingin membangkitkan (SITAI)?
+MSG_OTHER_11	(ITEM_N) didapatkan dari peti!
+MSG_OTHER_12	(NUM) gil didapatkan dari peti!
+MSG_OTHER_13	Kamu tidak bisa membawa lagi!
+MSG_OTHER_14	Peti ini kosong.
+MSG_OTHER_18	Monsters!
+MSG_OTHER_52	Pergi?
+THANKS_TO_EVERYONE	Kepada fans di seluruh dunia, baik masa lalu dan sekarang,\ndan kepada crew yang membawa originalitas kepada kehidupan,\nkita dari hati yang terdalam mengucapkan terimakasih.
+
